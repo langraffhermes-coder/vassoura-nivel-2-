@@ -1,52 +1,52 @@
-import { Clock, Home, Sparkles, Shield, Smile, ArrowRight, Droplets } from "lucide-react"
+﻿import { Clock, Home, Sparkles, Shield, Smile, ArrowRight, Droplets } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const benefits = [
   {
-    icon: Clock,
-    title: "Economize 4 Horas por Semana",
-    description: "O que antes levava 2 horas, agora leva 30 minutos. Mais tempo para você e sua família.",
-    highlight: "208 horas/ano livres",
+    icon: Sparkles,
+    title: "Sucacao Potente",
+    description: "Motor de 20.000 rpm para remover poeira e sujeira com precisao.",
+    highlight: "20.000 rpm",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
   {
-    icon: Droplets,
-    title: "Aspira Sólidos e Líquidos",
-    description: "Derramou café ou suco? O DREAME H12 PRO aspira líquidos em segundos sem esforço.",
-    highlight: "Limpeza completa em 1 passada",
+    icon: Smile,
+    title: "Operacao Ultrasilenciosa",
+    description: "Limpeza leve e discreta, sem interromper o descanso ou trabalho.",
+    highlight: "Silenciosa",
     color: "text-[#00BFA6]",
     bgColor: "bg-[#00BFA6]/10",
   },
   {
     icon: Home,
-    title: "Alcança TODO Canto",
-    description: "Design vertical passa embaixo de sofás, camas e móveis sem você se abaixar.",
-    highlight: "Zero esforço",
+    title: "2 em 1: Varre e Aspira",
+    description: "Combina varredora e sucao em um unico aparelho.",
+    highlight: "Praticidade total",
     color: "text-[#00BFA6]",
     bgColor: "bg-[#00BFA6]/10",
   },
   {
-    icon: Sparkles,
-    title: "Detecção Inteligente",
-    description: "Sensor ajusta automaticamente a potência. Mais eficiente em áreas com muita sujeira.",
-    highlight: "Tecnologia smart",
+    icon: Shield,
+    title: "Material Duravel",
+    description: "ABS de alta qualidade com escovas robustas e design inteligente nas pontas.",
+    highlight: "Mais durabilidade",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
   {
-    icon: Shield,
-    title: "Construído para Durar",
-    description: "Motor brushless de longa vida + bateria premium. Feito para anos de uso intenso.",
-    highlight: "Garantia de 1 ano",
+    icon: Droplets,
+    title: "Descarte por Botao",
+    description: "Reservatorio de po com descarte pratico e seguro.",
+    highlight: "Sem sujeira nas maos",
     color: "text-[#27AE60]",
     bgColor: "bg-[#27AE60]/10",
   },
   {
-    icon: Smile,
-    title: "Limpeza Sem Sofrimento",
-    description: "Tão leve e silencioso que limpar deixa de ser uma obrigação chata.",
-    highlight: "Zero dor nas costas",
+    icon: Clock,
+    title: "USB Recarregavel",
+    description: "Bateria 2000mAh para uso em quartos, salas, escritorios e hoteis.",
+    highlight: "Portatil",
     color: "text-[#00BFA6]",
     bgColor: "bg-[#00BFA6]/10",
   },
@@ -58,13 +58,13 @@ export function BenefitsSection() {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12 md:mb-16">
           <span className="inline-block text-[#00BFA6] font-semibold text-xs md:text-sm tracking-wider uppercase mb-3 md:mb-4">
-            TRANSFORMAÇÃO REAL
+            TRANSFORMACAO REAL
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-black text-foreground mb-4 md:mb-6 text-balance px-2">
             O Que Vai <span className="text-primary">Mudar</span> na Sua Vida
           </h2>
           <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto px-2">
-            Não é só um aspirador. É uma <strong className="text-foreground">nova forma de viver.</strong>
+            Nao e so uma vassoura. E uma <strong className="text-foreground">nova forma de viver.</strong>
           </p>
         </div>
 
@@ -96,7 +96,7 @@ export function BenefitsSection() {
             className="text-base md:text-lg px-6 md:px-8 py-6 md:py-7 bg-[#E53935] hover:bg-[#C62828] text-white font-bold shadow-lg shadow-[#E53935]/30 rounded-xl"
             onClick={() => document.getElementById("oferta")?.scrollIntoView({ behavior: "smooth" })}
           >
-            <span className="text-center">QUERO MEU DREAME H12 PRO COM 79% OFF</span>
+            <span className="text-center">QUERO MINHA VASSOURA INTELIGENTE 2 EM 1</span>
             <ArrowRight className="w-4 h-4 md:w-5 md:h-5 ml-2" />
           </Button>
         </div>

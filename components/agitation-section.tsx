@@ -1,26 +1,26 @@
-import { TrendingDown, Clock, DollarSign, Heart } from "lucide-react"
+﻿import { TrendingDown, Clock, DollarSign, Heart } from "lucide-react"
 
 const consequences = [
   {
     icon: Clock,
     title: "Tempo Perdido",
     description:
-      "Você perde em média 4 horas por semana lutando com aspiradores ruins. São 208 horas por ano – quase 9 DIAS da sua vida.",
+      "VocÃª perde em mÃ©dia 4 horas por semana lutando com vassouras comuns. SÃ£o 208 horas por ano â€“ quase 9 DIAS da sua vida.",
   },
   {
     icon: DollarSign,
     title: "Dinheiro Jogado Fora",
-    description: "Aspiradores baratos quebram em meses. Você já gastou R$ 500+ em aparelhos que não duraram.",
+    description: "Aspiradores baratos quebram em meses. VocÃª jÃ¡ gastou R$ 500+ em aparelhos que nÃ£o duraram.",
   },
   {
     icon: Heart,
-    title: "Saúde em Risco",
-    description: "Ácaros e poeira causam alergias, rinite e problemas respiratórios. Sua família merece ar limpo.",
+    title: "SaÃºde em Risco",
+    description: "Ãcaros e poeira causam alergias, rinite e problemas respiratÃ³rios. Sua famÃ­lia merece ar limpo.",
   },
   {
     icon: TrendingDown,
     title: "Qualidade de Vida",
-    description: "Em vez de descansar ou estar com a família, você passa o fim de semana limpando.",
+    description: "Em vez de descansar ou estar com a famÃ­lia, vocÃª passa o fim de semana limpando.",
   },
 ]
 
@@ -30,10 +30,10 @@ export function AgitationSection() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6 text-balance">
-            O <span className="text-primary">Preço Real</span> de Continuar Com Um Aspirador Ruim
+            O <span className="text-primary">PreÃ§o Real</span> de Continuar Com Um Aspirador Ruim
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Cada dia que passa, você está pagando um preço invisível...
+            Cada dia que passa, vocÃª estÃ¡ pagando um preÃ§o invisÃ­vel...
           </p>
         </div>
 
@@ -54,7 +54,7 @@ export function AgitationSection() {
 
         <div className="mt-12 text-center">
           <p className="text-2xl md:text-3xl font-bold text-foreground">
-            Mas existe uma <span className="text-primary">solução simples</span> para tudo isso...
+            Mas existe uma <span className="text-primary">soluÃ§Ã£o simples</span> para tudo isso...
           </p>
         </div>
       </div>

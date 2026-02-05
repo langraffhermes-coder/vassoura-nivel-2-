@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { AlertTriangle, Users, Package, TrendingUp } from "lucide-react"
 import { useEffect, useState } from "react"
@@ -31,7 +31,7 @@ export function ScarcitySection() {
       <div className="max-w-5xl mx-auto">
         {/* Main Stats */}
         <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 mb-6 md:mb-8">
-          {/* Stock Counter - vermelho para urgência */}
+          {/* Stock Counter - vermelho para urgÃªncia */}
           <div className="bg-white border-2 border-[#E53935]/30 rounded-xl md:rounded-2xl p-5 md:p-6 text-center shadow-lg">
             <Package className="w-10 h-10 md:w-12 md:h-12 text-[#E53935] mx-auto mb-2 md:mb-3" />
             <p className="text-4xl md:text-5xl font-black text-[#E53935] mb-1">{stockCount}</p>
@@ -63,11 +63,11 @@ export function ScarcitySection() {
             <TrendingUp className="w-10 h-10 md:w-12 md:h-12 text-[#27AE60] mx-auto mb-2 md:mb-3" />
             <p className="text-4xl md:text-5xl font-black text-[#27AE60] mb-1">53</p>
             <p className="text-foreground font-semibold text-sm md:text-base">Vendas Hoje</p>
-            <p className="text-[10px] md:text-xs text-muted-foreground mt-2">+23% em relação a ontem</p>
+            <p className="text-[10px] md:text-xs text-muted-foreground mt-2">+23% em relaÃ§Ã£o a ontem</p>
           </div>
         </div>
 
-        {/* Warning Banner - vermelho para urgência */}
+        {/* Warning Banner - vermelho para urgÃªncia */}
         <div className="bg-[#E53935]/10 border-2 border-[#E53935]/30 rounded-xl md:rounded-2xl p-5 md:p-6 flex flex-col md:flex-row items-center gap-4 md:gap-6">
           <div className="flex-shrink-0">
             <div className="w-14 h-14 md:w-16 md:h-16 bg-[#E53935] rounded-full flex items-center justify-center animate-pulse">
@@ -77,12 +77,12 @@ export function ScarcitySection() {
 
           <div className="flex-1 text-center md:text-left">
             <h3 className="text-lg md:text-xl font-black text-foreground mb-2">
-              ATENÇÃO: O estoque está acabando rapidamente!
+              ATENÃ‡ÃƒO: O estoque estÃ¡ acabando rapidamente!
             </h3>
             <p className="text-muted-foreground text-sm md:text-base">
-              Com <strong className="text-foreground">{viewerCount} pessoas</strong> vendo esta página agora e apenas{" "}
-              <strong className="text-[#E53935]">{stockCount} unidades</strong> restantes, não podemos garantir que esta
-              oferta estará disponível quando você voltar. Garanta o seu agora!
+              Com <strong className="text-foreground">{viewerCount} pessoas</strong> vendo esta pÃ¡gina agora e apenas{" "}
+              <strong className="text-[#E53935]">{stockCount} unidades</strong> restantes, nÃ£o podemos garantir que esta
+              oferta estarÃ¡ disponÃ­vel quando vocÃª voltar. Garanta o seu agora!
             </p>
           </div>
 

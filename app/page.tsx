@@ -2,7 +2,6 @@
 
 import { HeroSection } from "@/components/hero-section"
 import { SocialProofBar } from "@/components/social-proof-bar"
-import { VideoProofSection } from "@/components/video-proof-section"
 import { ProductGallerySection } from "@/components/product-gallery-section"
 import { TestimonialsSection } from "@/components/testimonials-section"
 import { GuaranteeSection } from "@/components/guarantee-section"
@@ -76,7 +75,6 @@ export default function Home() {
       <UrgencyTopBar />
       <HeroSection />
       <SocialProofBar />
-      <VideoProofSection />
       <ProductGallerySection />
       <OfferSection />
       <ComparisonSection />

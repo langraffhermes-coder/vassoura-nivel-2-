@@ -1,14 +1,14 @@
-import { X, Check } from "lucide-react"
+﻿import { X, Check } from "lucide-react"
 
 const comparisons = [
   { feature: "Sem fio", dreame: true, others: false },
-  { feature: "Escova Dupla Rotativa", dreame: true, others: false },
-  { feature: "Secagem a Ar Quente", dreame: true, others: false },
-  { feature: "35 min de Autonomia", dreame: true, others: false },
-  { feature: "Tanque 900ml", dreame: true, others: false },
-  { feature: "Detecção de Sujeira", dreame: true, others: false },
-  { feature: "Anti-Enrolamento", dreame: true, others: false },
-  { feature: "Garantia de 1 ano", dreame: true, others: false },
+  { feature: "2 em 1 (varre e aspira)", dreame: true, others: false },
+  { feature: "Motor 20.000 rpm", dreame: true, others: false },
+  { feature: "Operacao ultrasilenciosa", dreame: true, others: false },
+  { feature: "Descarte por botao", dreame: true, others: false },
+  { feature: "USB recarregavel", dreame: true, others: false },
+  { feature: "Material ABS duravel", dreame: true, others: false },
+  { feature: "Leve (aprox. 1112 g)", dreame: true, others: false },
 ]
 
 export function ComparisonSection() {
@@ -20,7 +20,7 @@ export function ComparisonSection() {
             COMPARATIVO
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-black text-foreground mb-4 md:mb-6 text-balance px-2">
-            Por Que o DREAME é <span className="text-primary">Diferente</span>?
+            Por que a Vassoura Inteligente e <span className="text-primary">Diferente</span>?
           </h2>
         </div>
 
@@ -29,10 +29,10 @@ export function ComparisonSection() {
           <div className="grid grid-cols-3 gap-2 md:gap-4 p-4 md:p-6 border-b border-border/80 bg-gradient-to-r from-[#0B0F14] to-[#0D1117] text-white">
             <div className="font-bold text-xs md:text-base text-left">Recurso</div>
             <div className="font-bold text-center text-xs md:text-base bg-[#27AE60]/10 border border-[#27AE60]/30 rounded-lg py-2">
-              DREAME H12 PRO
+              Vassoura Inteligente 2 em 1
             </div>
             <div className="font-bold text-center text-xs md:text-base bg-[#E53935]/10 border border-[#E53935]/30 rounded-lg py-2 text-white/80">
-              Aspiradores Comuns
+              Vassouras comuns
             </div>
           </div>
 
@@ -58,7 +58,7 @@ export function ComparisonSection() {
         </div>
 
         <p className="mt-6 md:mt-8 text-center text-muted-foreground text-xs md:text-sm px-2">
-          *Baseado em análise de 50+ aspiradores disponíveis no mercado brasileiro
+          *Baseado em comparacao com vassouras comuns disponiveis no mercado
         </p>
       </div>
     </section>

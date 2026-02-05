@@ -19,11 +19,17 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "DREAME H12 PRO - Aspirador Vertical Potente | Limpeza Profissional",
+  title: "Vassoura de Chao Inteligente Sem Fio 2 em 1 | Limpeza Eficiente e Silenciosa",
   description:
-    "O aspirador vertical mais potente do mercado. Limpeza profunda em segundos. Mais de 50.000 familias satisfeitas. Por apenas R$147,00 com desconto especial.",
+    "Vassoura de chao inteligente 2 em 1 com sucao potente de 20.000 rpm, silenciosa e recarregavel via USB. Limpeza pratica para casa e escritorio.",
   generator: "v0.app",
-  keywords: ["aspirador vertical", "dreame h12 pro", "limpeza profissional", "aspirador potente"],
+  keywords: [
+    "vassoura de chao inteligente",
+    "vassoura sem fio",
+    "vassoura 2 em 1",
+    "vassoura portatil",
+    "limpeza eficiente",
+  ],
   icons: {
     icon: [{ url: "/icon.png" }],
     apple: "/apple-icon.png",

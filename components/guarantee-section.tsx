@@ -1,4 +1,4 @@
-import { ShieldCheck, RotateCcw, HeartHandshake } from "lucide-react"
+﻿import { ShieldCheck, RotateCcw, HeartHandshake } from "lucide-react"
 
 export function GuaranteeSection() {
   return (
@@ -9,7 +9,7 @@ export function GuaranteeSection() {
             GARANTIA TRIPLA
           </span>
           <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6 text-balance">
-            Sua Compra é <span className="text-[#27AE60]">100% Protegida</span>
+            Sua Compra Ã© <span className="text-[#27AE60]">100% Protegida</span>
           </h2>
         </div>
 
@@ -20,7 +20,7 @@ export function GuaranteeSection() {
             </div>
             <h3 className="text-xl font-bold text-foreground mb-3">7 Dias para Testar</h3>
             <p className="text-muted-foreground">
-              Use o Clean Pro por 7 dias. Se não amar, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.
+              Use o Clean Pro por 7 dias. Se nÃ£o amar, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.
             </p>
           </div>
 
@@ -33,7 +33,7 @@ export function GuaranteeSection() {
             </div>
             <h3 className="text-xl font-bold text-foreground mb-3">1 Ano de Garantia</h3>
             <p className="text-muted-foreground">
-              Garantia total contra defeitos de fabricação. Qualquer problema, trocamos sem custo adicional.
+              Garantia total contra defeitos de fabricaÃ§Ã£o. Qualquer problema, trocamos sem custo adicional.
             </p>
           </div>
 
@@ -41,15 +41,15 @@ export function GuaranteeSection() {
             <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
               <HeartHandshake className="w-10 h-10 text-primary" />
             </div>
-            <h3 className="text-xl font-bold text-foreground mb-3">Suporte Vitalício</h3>
+            <h3 className="text-xl font-bold text-foreground mb-3">Suporte VitalÃ­cio</h3>
             <p className="text-muted-foreground">
-              Equipe brasileira pronta para ajudar. Dúvidas, assistência técnica, peças — estamos aqui para você.
+              Equipe brasileira pronta para ajudar. DÃºvidas, assistÃªncia tÃ©cnica, peÃ§as â€” estamos aqui para vocÃª.
             </p>
           </div>
         </div>
 
         <p className="mt-12 text-center text-lg text-foreground">
-          Ou seja: <strong className="text-[#27AE60]">o risco é TODO nosso.</strong> Você só ganha.
+          Ou seja: <strong className="text-[#27AE60]">o risco Ã© TODO nosso.</strong> VocÃª sÃ³ ganha.
         </p>
       </div>
     </section>

@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { Button } from "@/components/ui/button"
 import { ShoppingCart, X, Flame, Droplets, Sparkles } from "lucide-react"
@@ -54,16 +54,16 @@ export function StickyCtaBar() {
         <div className="hidden sm:flex items-center gap-4 md:gap-6">
           <div className="w-14 h-14 md:w-16 md:h-16 bg-gradient-to-br from-white to-gray-50 rounded-2xl flex items-center justify-center shadow-xl flex-shrink-0 border-2 border-primary/20 ring-2 ring-primary/10">
             <img
-              src="https://images.seeklogo.com/logo-png/53/2/dreame-logo-png_seeklogo-536846.png"
-              alt="DREAME"
+              src="/images/produto-fotos-optimized/1.jpg"
+              alt="Vassoura Inteligente"
               className="w-10 h-10 md:w-12 md:h-12 object-contain"
             />
           </div>
           <div>
-            <p className="font-black text-foreground text-lg md:text-xl mb-1">DREAME H12 PRO</p>
+            <p className="font-black text-foreground text-lg md:text-xl mb-1">Vassoura Inteligente 2 em 1</p>
             <div className="flex items-center gap-3 md:gap-4">
-              <span className="line-through text-muted-foreground text-sm md:text-base font-medium">R$ 499</span>
-              <span className="text-[#E53935] font-black text-2xl md:text-3xl">R$ 109,90</span>
+              <span className="line-through text-muted-foreground text-sm md:text-base font-medium">R$ 280</span>
+              <span className="text-[#E53935] font-black text-2xl md:text-3xl">R$ 65,88</span>
               <span className="bg-gradient-to-r from-[#E53935] to-[#C62828] text-white px-3 md:px-4 py-1.5 md:py-2 rounded-full text-xs md:text-sm font-black shadow-lg transform -rotate-2">
                 -79% OFF
               </span>
@@ -94,13 +94,13 @@ export function StickyCtaBar() {
             {/* Efeito de shimmer */}
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
             
-            {/* Conteúdo do botão mobile-optimized */}
+            {/* ConteÃºdo do botÃ£o mobile-optimized */}
             <div className="relative flex items-center justify-center gap-1 sm:gap-2 md:gap-3">
               <ShoppingCart className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 flex-shrink-0" />
               
               <span className="font-black text-center">
-                <span className="hidden sm:inline">QUERO MEU DREAME H12 PRO</span>
-                <span className="sm:hidden">QUERO MEU DREAME</span>
+                <span className="hidden sm:inline">QUERO MEU Vassoura Inteligente 2 em 1</span>
+                <span className="sm:hidden">QUERO MINHA VASSOURA</span>
               </span>
               
               <div className="flex items-center gap-1 bg-white/20 px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-full">
@@ -114,10 +114,8 @@ export function StickyCtaBar() {
       <CheckoutModal
         open={showCheckout}
         onClose={() => setShowCheckout(false)}
-        onConfirm={({ withKit }) => {
-          const url = withKit
-            ? "https://seguro.dreamebrasil.com/api/public/shopify?product=1649147895347&store=16491"
-            : "https://seguro.dreamebrasil.com/api/public/shopify?product=1649145998974&store=16491"
+        onConfirm={() => {
+          const url = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
           window.location.href = url
         }}
       />

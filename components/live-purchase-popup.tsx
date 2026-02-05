@@ -1,15 +1,15 @@
-"use client"
+﻿"use client"
 
 import { useEffect, useState } from "react"
 import { ShoppingCart, MapPin, Clock } from "lucide-react"
 import { createPortal } from "react-dom"
 
 const mockPurchases = [
-  { name: "Carlos R.", city: "São Paulo, SP", timeAgo: "3 min" },
+  { name: "Carlos R.", city: "SÃ£o Paulo, SP", timeAgo: "3 min" },
   { name: "Maria L.", city: "Rio de Janeiro, RJ", timeAgo: "5 min" },
-  { name: "João S.", city: "Belo Horizonte, MG", timeAgo: "7 min" },
+  { name: "JoÃ£o S.", city: "Belo Horizonte, MG", timeAgo: "7 min" },
   { name: "Ana P.", city: "Porto Alegre, RS", timeAgo: "8 min" },
-  { name: "Pedro M.", city: "Brasília, DF", timeAgo: "2 min" },
+  { name: "Pedro M.", city: "BrasÃ­lia, DF", timeAgo: "2 min" },
   { name: "Lucia F.", city: "Salvador, BA", timeAgo: "4 min" },
   { name: "Roberto K.", city: "Curitiba, PR", timeAgo: "6 min" },
   { name: "Fernanda T.", city: "Fortaleza, CE", timeAgo: "9 min" },
@@ -74,7 +74,7 @@ export function LivePurchasePopup() {
           <p className="text-xs font-bold text-foreground leading-tight">
             <span className="text-[#27AE60]">{currentPurchase.name}</span> comprou
           </p>
-          <p className="text-[10px] text-muted-foreground">há {currentPurchase.timeAgo}</p>
+          <p className="text-[10px] text-muted-foreground">hÃ¡ {currentPurchase.timeAgo}</p>
         </div>
 
         <div className="w-1.5 h-1.5 bg-[#27AE60] rounded-full animate-pulse flex-shrink-0" />

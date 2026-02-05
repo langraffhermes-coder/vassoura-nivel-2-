@@ -3,22 +3,9 @@
 import { Button } from "@/components/ui/button"
 import { Truck, ShieldCheck, Clock, Flame, CreditCard, Sparkles } from "lucide-react"
 import { useEffect, useState } from "react"
-import { OrderBump } from "./order-bump"
 import { CheckoutModal } from "./checkout-modal"
 import { SavingsCalculator } from "./savings-calculator"
 import { sharedState } from "./urgency-top-bar"
-
-const included = [
-  "DREAME H12 PRO Aspirador Vertical",
-  "Base de Carregamento Rápido",
-  "Bocal Multi-Superfície",
-  "Bocal para Frestas",
-  "Escova Dupla Motorizada",
-  "Escova para Estofados",
-  "Filtro HEPA Extra (R$49 de bônus)",
-  "Manual em Português",
-  "Garantia Estendida de 1 Ano",
-]
 
 const formatTimeLeft = (target: number) => {
   const now = Date.now()
@@ -31,7 +18,6 @@ const formatTimeLeft = (target: number) => {
 
 export function OfferSection() {
   const [timeLeft, setTimeLeft] = useState({ hours: 0, minutes: 0, seconds: 0 })
-  const [orderBumpSelected, setOrderBumpSelected] = useState(false)
   const [showCheckout, setShowCheckout] = useState(false)
   const [stockCount, setStockCount] = useState(sharedState.stockCount)
 
@@ -69,13 +55,13 @@ export function OfferSection() {
         <div className="text-center mb-12 md:mb-16 animate-fade-in-up">
           <div className="inline-flex items-center gap-1.5 md:gap-2.5 bg-gradient-to-r from-[#E53935] to-[#C62828] text-white px-5 md:px-8 py-3 md:py-4 rounded-full text-sm md:text-lg font-black mb-6 md:mb-8 shadow-premium-lg shadow-[#E53935]/30 animate-pulse-fast">
             <Flame className="w-5 h-5 md:w-6 md:h-6" />
-            <span className="hidden sm:inline">OFERTA ESPECIAL — ÚLTIMAS HORAS</span>
+            <span className="hidden sm:inline">OFERTA ESPECIAL - ULTIMAS HORAS</span>
             <span className="sm:hidden">OFERTA ESPECIAL</span>
             <Sparkles className="w-4 h-4 md:w-5 md:h-5" />
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-6xl font-black text-foreground mb-4 tracking-tight text-balance px-2">
-            Garanta o Seu <span className="text-gradient">DREAME H12 PRO</span> Agora
+            Garanta a Sua <span className="text-gradient">Vassoura Inteligente 2 em 1</span> Agora
           </h2>
           <p className="text-base md:text-xl text-muted-foreground max-w-2xl mx-auto px-2">
             Aproveite o desconto exclusivo antes que o estoque acabe
@@ -83,30 +69,18 @@ export function OfferSection() {
 
           <div className="flex items-center justify-center gap-2 md:gap-3 mt-8 md:mt-10 px-2">
             <div className="bg-white border-2 border-[#E53935]/20 rounded-xl md:rounded-2xl p-3 md:p-6 min-w-[70px] md:min-w-[100px] shadow-premium hover:scale-105 transition-transform">
-              <p className="text-2xl md:text-4xl font-black text-[#E53935] tabular-nums">
-                {String(timeLeft.hours).padStart(2, "0")}
-              </p>
-              <p className="text-[10px] md:text-xs text-muted-foreground uppercase font-bold mt-1 tracking-wider">
-                Horas
-              </p>
+              <p className="text-2xl md:text-4xl font-black text-[#E53935] tabular-nums">{String(timeLeft.hours).padStart(2, "0")}</p>
+              <p className="text-[10px] md:text-xs text-muted-foreground uppercase font-bold mt-1 tracking-wider">Horas</p>
             </div>
             <span className="text-xl md:text-3xl font-black text-[#E53935]">:</span>
             <div className="bg-white border-2 border-[#E53935]/20 rounded-xl md:rounded-2xl p-3 md:p-6 min-w-[70px] md:min-w-[100px] shadow-premium hover:scale-105 transition-transform">
-              <p className="text-2xl md:text-4xl font-black text-[#E53935] tabular-nums">
-                {String(timeLeft.minutes).padStart(2, "0")}
-              </p>
-              <p className="text-[10px] md:text-xs text-muted-foreground uppercase font-bold mt-1 tracking-wider">
-                Min
-              </p>
+              <p className="text-2xl md:text-4xl font-black text-[#E53935] tabular-nums">{String(timeLeft.minutes).padStart(2, "0")}</p>
+              <p className="text-[10px] md:text-xs text-muted-foreground uppercase font-bold mt-1 tracking-wider">Min</p>
             </div>
             <span className="text-xl md:text-3xl font-black text-[#E53935]">:</span>
             <div className="bg-white border-2 border-[#E53935]/20 rounded-xl md:rounded-2xl p-3 md:p-6 min-w-[70px] md:min-w-[100px] shadow-premium hover:scale-105 transition-transform">
-              <p className="text-2xl md:text-4xl font-black text-[#E53935] tabular-nums">
-                {String(timeLeft.seconds).padStart(2, "0")}
-              </p>
-              <p className="text-[10px] md:text-xs text-muted-foreground uppercase font-bold mt-1 tracking-wider">
-                Seg
-              </p>
+              <p className="text-2xl md:text-4xl font-black text-[#E53935] tabular-nums">{String(timeLeft.seconds).padStart(2, "0")}</p>
+              <p className="text-[10px] md:text-xs text-muted-foreground uppercase font-bold mt-1 tracking-wider">Seg</p>
             </div>
           </div>
         </div>
@@ -120,74 +94,47 @@ export function OfferSection() {
                 backgroundSize: "1000px 100%",
               }}
             />
-            <p className="text-white font-black text-xl tracking-wide relative z-10">
-              FRETE GRÁTIS PARA TODO BRASIL
-            </p>
+            <p className="text-white font-black text-xl tracking-wide relative z-10">FRETE GRATIS PARA TODO BRASIL</p>
           </div>
 
           <div className="p-5 sm:p-8 md:p-10 lg:p-14">
             <div className="text-center mb-10 md:mb-12">
               <div className="inline-flex items-center gap-2 md:gap-3 mb-3 flex-wrap justify-center">
-                <p className="text-muted-foreground line-through text-lg md:text-2xl">De R$ 499,00</p>
-                <span className="bg-[#E53935] text-white px-3 md:px-4 py-1.5 md:py-2 rounded-full text-base md:text-lg font-black shadow-lg">
-                  -79%
-                </span>
+                <p className="text-muted-foreground line-through text-lg md:text-2xl">De R$ 280,00</p>
+                <span className="bg-[#E53935] text-white px-3 md:px-4 py-1.5 md:py-2 rounded-full text-base md:text-lg font-black shadow-lg">-76%</span>
               </div>
 
               <div className="my-4 md:my-6">
                 <div className="flex items-baseline justify-center gap-1 md:gap-2">
                   <span className="text-2xl md:text-4xl font-bold text-muted-foreground">R$</span>
-                  <span className="text-6xl sm:text-7xl md:text-9xl font-black text-gradient tracking-tighter">
-                    109,90
-                  </span>
+                  <span className="text-6xl sm:text-7xl md:text-9xl font-black text-gradient tracking-tighter">65,88</span>
                 </div>
               </div>
 
               <div className="flex items-center justify-center gap-2 md:gap-2.5 text-sm md:text-lg bg-primary/5 rounded-xl px-4 md:px-6 py-3 md:py-4 border border-primary/10">
                 <CreditCard className="w-5 h-5 md:w-6 md:h-6 text-primary flex-shrink-0" />
-                <span className="text-foreground text-center font-bold">Oferta válida somente para pagamento via PIX</span>
+                <span className="text-foreground text-center font-bold">Oferta valida somente para pagamento via PIX</span>
               </div>
             </div>
 
-            {/* Savings Calculator */}
             <div className="mb-8 md:mb-10">
-              <SavingsCalculator
-                originalPrice={499}
-                currentPrice={109.9}
-                pixDiscount={5}
-                showAnimation={true}
-              />
+              <SavingsCalculator originalPrice={280} currentPrice={65.88} pixDiscount={5} showAnimation={true} />
             </div>
 
             <div className="space-y-4 md:space-y-5">
-              {/* CTA principal abre modal para escolha de cor e kit */}
               <Button
                 size="lg"
                 className="w-full text-sm sm:text-lg md:text-xl py-5 sm:py-6 md:py-8 px-4 sm:px-6 bg-gradient-to-r from-[#E53935] to-[#C62828] hover:from-[#C62828] hover:to-[#B71C1C] text-white font-black shadow-premium-lg shadow-[#E53935]/40 transition-all duration-300 hover:scale-[1.02] rounded-xl md:rounded-2xl text-center leading-tight whitespace-normal flex items-center justify-center gap-2 sm:gap-3"
                 onClick={() => setShowCheckout(true)}
               >
                 <Sparkles className="hidden sm:block w-5 h-5 md:w-6 md:h-6" />
-                <span className="flex-1 text-center">QUERO MEU DREAME H12 PRO COM 79% OFF</span>
+                <span className="flex-1 text-center">QUERO MINHA VASSOURA INTELIGENTE 2 EM 1</span>
                 <span className="hidden sm:block w-5 md:w-6" aria-hidden />
               </Button>
 
-              <div className="w-full text-xs md:text-sm text-foreground text-center bg-white border border-border rounded-lg py-3 px-4">
-                {orderBumpSelected
-                  ? "Você selecionou o kit de substituição por R$ 19,90. O checkout incluirá aspirador + kit."
-                  : "Kit de substituição opcional por R$ 19,90. Escolha na seção abaixo se quiser levar junto."}
-              </div>
-
               <p className="text-center text-xs md:text-sm text-muted-foreground bg-[#E53935]/5 py-2.5 md:py-3 px-3 md:px-4 rounded-xl border border-[#E53935]/10">
-                Estoque limitado: apenas{" "}
-                <strong className="text-[#E53935] text-sm md:text-base">{stockCount} unidades</strong> disponíveis nesta
-                oferta
+                Estoque limitado: apenas <strong className="text-[#E53935] text-sm md:text-base">{stockCount} unidades</strong> disponiveis nesta oferta
               </p>
-
-            </div>
-
-            <div className="mt-10 md:mt-12">
-              <p className="text-sm md:text-base font-black text-foreground mb-3">Kit de manutenção (opcional)</p>
-              <OrderBump selected={orderBumpSelected} onToggle={setOrderBumpSelected} />
             </div>
 
             <div className="mt-10 md:mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
@@ -195,7 +142,7 @@ export function OfferSection() {
                 <div className="w-12 h-12 md:w-16 md:h-16 bg-[#27AE60]/10 rounded-xl md:rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Truck className="w-6 h-6 md:w-8 md:h-8 text-[#27AE60]" />
                 </div>
-                <span className="text-xs md:text-sm text-foreground font-bold text-center">Frete Grátis</span>
+                <span className="text-xs md:text-sm text-foreground font-bold text-center">Frete Gratis</span>
                 <span className="text-[10px] md:text-xs text-muted-foreground text-center">Todo Brasil</span>
               </div>
               <div className="flex flex-col items-center gap-2 md:gap-3 group">
@@ -209,24 +156,19 @@ export function OfferSection() {
                 <div className="w-12 h-12 md:w-16 md:h-16 bg-primary/10 rounded-xl md:rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Clock className="w-6 h-6 md:w-8 md:h-8 text-primary" />
                 </div>
-                <span className="text-xs md:text-sm text-foreground font-bold text-center">Entrega Rápida</span>
-                <span className="text-[10px] md:text-xs text-muted-foreground text-center">3-7 dias úteis</span>
+                <span className="text-xs md:text-sm text-foreground font-bold text-center">Entrega Rapida</span>
+                <span className="text-[10px] md:text-xs text-muted-foreground text-center">3-7 dias uteis</span>
               </div>
             </div>
-
           </div>
         </div>
       </div>
 
       <CheckoutModal
         open={showCheckout}
-        initialKitSelected={orderBumpSelected}
         onClose={() => setShowCheckout(false)}
-        onConfirm={({ withKit }) => {
-          setOrderBumpSelected(withKit)
-          const url = withKit
-            ? "https://seguro.dreamebrasil.com/api/public/shopify?product=1649147895347&store=16491"
-            : "https://seguro.dreamebrasil.com/api/public/shopify?product=1649145998974&store=16491"
+        onConfirm={() => {
+          const url = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
           window.location.href = url
         }}
       />

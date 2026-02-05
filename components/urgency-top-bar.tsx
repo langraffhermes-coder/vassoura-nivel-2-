@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { useEffect, useState } from "react"
 import { Clock, Eye, Flame } from "lucide-react"
@@ -13,7 +13,7 @@ type UrgencySnapshot = {
 
 type Listener = () => void
 
-// nova versão para resetar estado anterior e alinhar estoque/tempo
+// nova versÃ£o para resetar estado anterior e alinhar estoque/tempo
 const STORAGE_KEY = "dreame-urgency-state-v4"
 
 const rand = (min: number, max: number) => Math.floor(Math.random() * (max - min + 1)) + min
@@ -130,7 +130,7 @@ const sharedState = {
     if (this.salesTimeoutId) return
 
     const scheduleSale = () => {
-      // Lógica progressiva de diminuição do estoque
+      // LÃ³gica progressiva de diminuiÃ§Ã£o do estoque
       const currentStock = this.state.stockCount
       const initialStock = this.state.initialStock
       const minStock = this.state.minStock
@@ -141,16 +141,16 @@ const sharedState = {
       let delay: number
       
       if (stockPercentage > 70) {
-        // Estoque alto (140-84): vende rápido (30-50s)
+        // Estoque alto (140-84): vende rÃ¡pido (30-50s)
         delay = 30000 + Math.random() * 20000
       } else if (stockPercentage > 40) {
-        // Estoque médio (84-72): velocidade média (45-75s)
+        // Estoque mÃ©dio (84-72): velocidade mÃ©dia (45-75s)
         delay = 45000 + Math.random() * 30000
       } else if (stockPercentage > 20) {
         // Estoque baixo (72-66): mais lento (60-120s)
         delay = 60000 + Math.random() * 60000
       } else {
-        // Estoque crítico (66-60): muito lento (90-180s)
+        // Estoque crÃ­tico (66-60): muito lento (90-180s)
         delay = 90000 + Math.random() * 90000
       }
       

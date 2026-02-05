@@ -1,4 +1,4 @@
-/* Client-side deterrent: anti-clone/anti-devtools with mobile-safe checks */
+﻿/* Client-side deterrent: anti-clone/anti-devtools with mobile-safe checks */
 "use client"
 
 import { useEffect } from "react"

@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { useEffect, useState } from "react"
 import { createPortal } from "react-dom"
@@ -64,10 +64,10 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
           <div className="relative z-10">
             <div className="flex items-center gap-2 mb-2">
               <Zap className="w-6 h-6 text-yellow-300" />
-              <span className="font-black text-lg">OFERTA IMPERDÍVEL!</span>
+              <span className="font-black text-lg">OFERTA IMPERDÃVEL!</span>
             </div>
             <h3 id="exit-intent-title" className="text-2xl font-black mb-1">Desconto Extra Exclusivo!</h3>
-            <p className="text-white/90 text-sm">Aproveite esta oportunidade única para economizar ainda mais</p>
+            <p className="text-white/90 text-sm">Aproveite esta oportunidade Ãºnica para economizar ainda mais</p>
           </div>
         </div>
 
@@ -83,15 +83,15 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
               Desconto Extra de <span className="text-[#E53935]">7% OFF</span>
             </h4>
             <p className="text-muted-foreground text-sm">
-              Use o cupom <span className="font-bold text-foreground bg-[#F5F7FA] px-2 py-1 rounded">DREAME10</span> e pague apenas
+              Use o cupom <span className="font-bold text-foreground bg-[#F5F7FA] px-2 py-1 rounded">LIMPEZA10</span> e pague apenas
             </p>
             
             <div className="my-4">
               <div className="flex items-baseline justify-center gap-2">
-                <span className="text-muted-foreground line-through text-lg">R$ 109,90</span>
-                <span className="text-3xl font-black text-[#27AE60]">R$ 102,21</span>
+                <span className="text-muted-foreground line-through text-lg">R$ 65,88</span>
+                <span className="text-3xl font-black text-[#27AE60]">R$ 61,27</span>
               </div>
-              <p className="text-xs text-muted-foreground mt-1">ou 12x de R$ 8,52 sem juros</p>
+              <p className="text-xs text-muted-foreground mt-1">ou 12x de R$ 5,11 sem juros</p>
             </div>
           </div>
 
@@ -110,15 +110,15 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
           <div className="space-y-2 text-sm">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-[#27AE60] rounded-full" />
-              <span>Frete GRÁTIS para todo Brasil</span>
+              <span>Frete GRÃTIS para todo Brasil</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-[#27AE60] rounded-full" />
-              <span>Garantia de 1 ano + Suporte em português</span>
+              <span>Garantia de 1 ano + Suporte em portuguÃªs</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-[#27AE60] rounded-full" />
-              <span>Satisfação garantida ou seu dinheiro de volta</span>
+              <span>SatisfaÃ§Ã£o garantida ou seu dinheiro de volta</span>
             </div>
           </div>
 
@@ -129,7 +129,7 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
               onClick={onClose}
               className="flex-1 border-border text-muted-foreground hover:bg-muted"
             >
-              Não, obrigado
+              NÃ£o, obrigado
             </Button>
             <Button
               onClick={onAccept}
@@ -140,7 +140,7 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
           </div>
 
           <p className="text-xs text-center text-muted-foreground mt-2">
-            ⚡ Cupom válido apenas para esta sessão
+            âš¡ Cupom vÃ¡lido apenas para esta sessÃ£o
           </p>
         </div>
       </div>

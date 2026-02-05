@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { useState } from "react"
 import Image from "next/image"
@@ -13,48 +13,48 @@ export function FinalCtaSection() {
     <section className="py-16 sm:py-20 px-4 sm:px-6 bg-gradient-to-b from-white to-[#F5F7FA]">
       <div className="max-w-4xl mx-auto text-center">
         <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6 text-balance px-1">
-          Você Tem <span className="text-primary">2 Opções</span> Agora
+          Voce Tem <span className="text-primary">2 Opcoes</span> Agora
         </h2>
 
         <div className="grid md:grid-cols-2 gap-6 sm:gap-8 my-10 sm:my-12">
           {/* Option 1 - Bad Choice */}
           <div className="bg-white border border-border rounded-2xl p-6 sm:p-8 text-left opacity-60">
-            <h3 className="text-lg sm:text-xl font-bold text-muted-foreground mb-4">Opção 1: Fechar esta página</h3>
+            <h3 className="text-lg sm:text-xl font-bold text-muted-foreground mb-4">Opcao 1: Fechar esta pagina</h3>
             <ul className="space-y-3 text-sm sm:text-base text-muted-foreground">
               <li>Continuar com dor nas costas</li>
-              <li>Continuar gastando com aspiradores ruins</li>
-              <li>Perder esta oferta de 79% OFF</li>
+              <li>Continuar gastando com limpeza ineficiente</li>
+              <li>Perder esta oferta especial</li>
             </ul>
           </div>
 
-          {/* Option 2 - Good Choice - borda azul */}
+          {/* Option 2 - Good Choice */}
           <div className="bg-white border-2 border-primary rounded-2xl p-6 sm:p-8 text-left relative shadow-lg">
             <div className="absolute -top-4 sm:-top-3 left-1/2 -translate-x-1/2">
               <span className="bg-primary text-white px-5 sm:px-6 py-1.5 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap shadow-md">
                 ESCOLHA INTELIGENTE
               </span>
             </div>
-            <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">Opção 2: Garantir seu DREAME H12 PRO</h3>
+            <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">Opcao 2: Garantir sua Vassoura Inteligente 2 em 1</h3>
             <ul className="space-y-3 sm:space-y-4 text-foreground text-sm sm:text-base">
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                Limpar a casa em metade do tempo
+                Limpeza rapida e eficiente
               </li>
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                Zero dor e zero esforço
+                Operacao silenciosa
               </li>
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                Ar mais limpo e saudável
+                Sem fio e leve
               </li>
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                Produto que dura anos
+                Descarte por botao
               </li>
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                79% OFF + Frete Grátis + Brindes
+                USB recarregavel
               </li>
             </ul>
           </div>
@@ -66,7 +66,7 @@ export function FinalCtaSection() {
             className="w-full text-sm sm:text-lg md:text-xl py-6 sm:py-7 md:py-8 px-5 sm:px-8 min-h-[64px] sm:min-h-[72px] bg-[#E53935] hover:bg-[#C62828] text-white font-black shadow-lg shadow-[#E53935]/30 transition-all duration-300 hover:scale-[1.02] text-center leading-tight whitespace-normal flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-3 rounded-xl"
             onClick={() => setShowCheckout(true)}
           >
-            <span className="text-center">QUERO MEU DREAME H12 PRO COM 79% OFF</span>
+            <span className="text-center">QUERO MINHA VASSOURA INTELIGENTE 2 EM 1</span>
             <ArrowRight className="w-6 h-6 sm:ml-1 flex-shrink-0" />
           </Button>
 
@@ -76,15 +76,13 @@ export function FinalCtaSection() {
             </span>
             <span className="flex items-center gap-2">
               <Truck className="w-4 h-4 text-[#27AE60]" />
-              Frete grátis
+              Frete gratis
             </span>
           </div>
         </div>
 
         <p className="mt-12 text-muted-foreground text-sm max-w-xl mx-auto">
-          P.S.: Esta oferta com <strong className="text-[#E53935]">64% de desconto</strong> é válida apenas enquanto
-          durar o estoque promocional. Não sabemos quando teremos novamente. Se você está lendo isso, ainda dá tempo -
-          mas não deixe para depois.
+          P.S.: Esta oferta e valida apenas enquanto durar o estoque promocional.
         </p>
 
         <div className="mt-10 flex flex-col items-center gap-4">
@@ -102,7 +100,7 @@ export function FinalCtaSection() {
             <div className="bg-white border border-border rounded-lg p-2 shadow-sm">
               <Image
                 src="https://blog.mundolipedema.com.br/wp-content/uploads/2022/06/certificado1-1024x1024.png"
-                alt="Certificado de segurança"
+                alt="Certificado de seguranca"
                 width={48}
                 height={48}
                 loading="lazy"
@@ -110,32 +108,13 @@ export function FinalCtaSection() {
               />
             </div>
           </div>
-
-          <a
-            href="https://www.instagram.com/dreamebrasil/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-2 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-          >
-            <Image
-              src="/images/instagram/instagram%20logo.png"
-              alt="Instagram Dreame Brasil"
-              width={32}
-              height={32}
-              className="w-8 h-8 object-contain"
-              loading="lazy"
-            />
-            <span>@dreamebrasil</span>
-          </a>
         </div>
 
         <CheckoutModal
           open={showCheckout}
           onClose={() => setShowCheckout(false)}
-          onConfirm={({ withKit }) => {
-            const url = withKit
-              ? "https://seguro.dreamebrasil.com/api/public/shopify?product=1649147895347&store=16491"
-              : "https://seguro.dreamebrasil.com/api/public/shopify?product=1649145998974&store=16491"
+          onConfirm={() => {
+            const url = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
             window.location.href = url
           }}
         />

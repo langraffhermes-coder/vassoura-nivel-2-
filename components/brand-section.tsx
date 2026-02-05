@@ -1,27 +1,27 @@
-"use client"
+﻿"use client"
 
 import { ShieldCheck, Headphones, Truck, BadgeCheck } from "lucide-react"
 
 const reasons = [
   {
     icon: ShieldCheck,
-    title: "Garantia Oficial e Risco Zero",
-    desc: "Compre com a certeza de um produto original, com garantia total da Dreame Brasil e devolução simples, sem burocracia.",
+    title: "Garantia e Compra Segura",
+    desc: "Produto com politica de devolucao simples e suporte ao cliente sem burocracia.",
   },
   {
     icon: Truck,
-    title: "Entrega Rápida e Rastreamento",
-    desc: "Produtos já no Brasil, prontos para envio. Receba seu Dreame em tempo recorde com rastreamento completo do pedido até sua casa.",
+    title: "Entrega e Rastreamento",
+    desc: "Envio rapido com codigo de rastreio para acompanhar o pedido ate a sua casa.",
   },
   {
     icon: BadgeCheck,
-    title: "Suporte Técnico Local e Peças",
-    desc: "Acesse a rede de assistência técnica autorizada no Brasil. Garantia de manutenção, troca e peças originais sempre que precisar.",
+    title: "Qualidade Garantida",
+    desc: "Controle de qualidade e materiais duraveis para uso continuo no dia a dia.",
   },
   {
     icon: Headphones,
-    title: "Seu Suporte em Português",
-    desc: "Equipe brasileira pronta para ajudar. Tire dúvidas, receba suporte pós-venda e acompanhe seu pedido com atendimento humano e dedicado.",
+    title: "Suporte em Portugues",
+    desc: "Atendimento pronto para tirar duvidas antes e depois da compra.",
   },
 ]
 
@@ -31,10 +31,10 @@ export function BrandSection() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-8 md:mb-12">
           <span className="inline-block text-primary font-semibold text-xs md:text-sm tracking-wider uppercase mb-3">
-            Por que Dreame Brasil
+            Por que comprar aqui
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-foreground text-balance px-2">
-            Compra oficial, suporte local e entrega segura
+            Compra segura, suporte e entrega confiavel
           </h2>
         </div>
 

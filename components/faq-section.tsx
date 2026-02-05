@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { ChevronDown } from "lucide-react"
 import { useState } from "react"
@@ -6,34 +6,34 @@ import { cn } from "@/lib/utils"
 
 const faqs = [
   {
-    question: "O DREAME H12 PRO realmente funciona ou é só propaganda?",
+    question: "A vassoura inteligente 2 em 1 realmente funciona?",
     answer:
-      "Entendemos sua desconfiança — há muitos produtos ruins no mercado. Por isso oferecemos 7 dias para você testar. Se não funcionar exatamente como prometemos, devolvemos 100% do seu dinheiro. Já são mais de 50.000 unidades vendidas com 98.7% de satisfação. O risco é todo nosso.",
+      "Sim. Ela combina varredora e sucao em um unico aparelho, com motor de 20.000 rpm para remover poeira e sujeira com precisao.",
   },
   {
-    question: "Quanto tempo dura a bateria na prática?",
+    question: "Quanto tempo dura a bateria na pratica?",
     answer:
-      "35 minutos no modo normal e 20 minutos no modo turbo. Na prática, isso é suficiente para limpar uma casa de 3 quartos inteira sem precisar recarregar. A bateria de lítio premium mantém a capacidade por anos de uso.",
+      "A autonomia varia conforme o uso e o nivel de sujeira. A bateria de polimero de litio 18650 (2000mAh) e recarregavel via USB.",
   },
   {
-    question: "Funciona bem em pelos de cachorro e gato?",
+    question: "Ela e silenciosa?",
     answer:
-      "SIM! A escova dupla rotativa com sistema anti-enrolamento foi desenvolvida especificamente para isso. A tecnologia de detecção inteligente remove pelos curtos e longos de sofás, tapetes, camas e qualquer superfície. É um dos nossos diferenciais mais elogiados pelos clientes.",
+      "Sim. A operacao e ultrasilenciosa, ideal para limpar sem incomodar o descanso ou o trabalho.",
   },
   {
-    question: "E se quebrar depois da garantia?",
+    question: "Serve para quais ambientes?",
     answer:
-      "O motor brushless é projetado para durar 10+ anos com uso normal. Mesmo após a garantia, oferecemos suporte técnico brasileiro e peças de reposição a preço acessível. Você não fica desamparado.",
+      "Indicada para quartos, salas, escritorios e hoteis. Funciona muito bem em pisos frios, madeira, ceramica, laminado e azulejo.",
   },
   {
-    question: "O frete é realmente grátis?",
+    question: "O que vem na embalagem?",
     answer:
-      "Sim, 100% grátis para todo o Brasil. Enviamos pelos Correios ou transportadora, dependendo da região. Prazo médio de 3-7 dias úteis para capitais e 7-12 dias para interior.",
+      "1 cabeca de vassoura com bateria inclusa, 4 hastes extensoras, 1 manual e 1 cabo de dados USB.",
   },
   {
-    question: "Como funciona a garantia de 7 dias?",
+    question: "Como descartar a sujeira?",
     answer:
-      "Simples: receba, teste por 7 dias. Se não amar, entre em contato que organizamos a devolução sem custo. Assim que recebermos o produto, devolvemos 100% do valor. Sem burocracia, sem perguntas chatas.",
+      "O reservatorio de po tem descarte por botao, rapido e pratico.",
   },
 ]
 
@@ -76,10 +76,10 @@ export function FaqSection() {
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-12">
           <span className="inline-block text-[#00BFA6] font-semibold text-sm tracking-wider uppercase mb-4">
-            DÚVIDAS FREQUENTES
+            DÃšVIDAS FREQUENTES
           </span>
           <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6">
-            Ainda Tem <span className="text-primary">Dúvidas</span>?
+            Ainda Tem <span className="text-primary">DÃºvidas</span>?
           </h2>
           <p className="text-muted-foreground text-lg">Respondemos as perguntas mais comuns dos nossos clientes</p>
         </div>

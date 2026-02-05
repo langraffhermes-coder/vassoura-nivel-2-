@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { useEffect, useState } from "react"
 import { TrendingDown, Calculator, Sparkles } from "lucide-react"
@@ -11,8 +11,8 @@ type SavingsCalculatorProps = {
 }
 
 export function SavingsCalculator({
-  originalPrice = 499,
-  currentPrice = 109.9,
+  originalPrice = 280,
+  currentPrice = 65.88,
   pixDiscount = 5,
   showAnimation = true,
 }: SavingsCalculatorProps) {
@@ -85,7 +85,7 @@ export function SavingsCalculator({
           {/* Value proposition */}
           <div className="mt-3 pt-3 border-t border-[#27AE60]/20">
             <p className="text-xs font-semibold text-foreground">
-              💰 Você está economizando <span className="text-[#27AE60]">mais de {Math.round(totalSavings)}</span> reais nesta compra!
+              ðŸ’° VocÃª estÃ¡ economizando <span className="text-[#27AE60]">mais de {Math.round(totalSavings)}</span> reais nesta compra!
             </p>
           </div>
         </div>

@@ -1,4 +1,4 @@
-import { Star, CheckCircle } from "lucide-react"
+﻿import { Star, CheckCircle } from "lucide-react"
 
 export function VideoProofSection() {
   return (
@@ -6,13 +6,13 @@ export function VideoProofSection() {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12">
           <span className="inline-block text-[#00BFA6] font-semibold text-sm tracking-wider uppercase mb-4">
-            VEJA EM AÇÃO
+            VEJA EM AÃ‡ÃƒO
           </span>
           <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6 text-balance">
-            Cliente Real Usando o <span className="text-primary">DREAME H12 PRO</span>
+            Cliente Real Usando a <span className="text-primary">Vassoura Inteligente 2 em 1</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Assista ao vídeo de apresentação mostrando o DREAME H12 PRO em ação real
+            Assista ao vÃ­deo de apresentaÃ§Ã£o mostrando o Vassoura Inteligente 2 em 1 em aÃ§Ã£o real
           </p>
         </div>
 
@@ -25,7 +25,7 @@ export function VideoProofSection() {
               allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture"
               allowFullScreen
               className="absolute inset-0 h-full w-full"
-              title="DREAME H12 PRO - Apresentação"
+              title="Vassoura Inteligente 2 em 1 - ApresentaÃ§Ã£o"
             />
             <div className="absolute top-4 left-4 bg-[#E53935] text-white px-3 py-1.5 rounded-full text-xs md:text-sm font-bold shadow-lg">
               RESULTADO REAL
@@ -40,13 +40,13 @@ export function VideoProofSection() {
                 ))}
               </div>
               <p className="text-xl md:text-2xl font-black text-primary">5/5</p>
-              <p className="text-xs md:text-sm text-muted-foreground mt-1">Avaliação</p>
+              <p className="text-xs md:text-sm text-muted-foreground mt-1">AvaliaÃ§Ã£o</p>
             </div>
 
             <div className="bg-white border border-border rounded-2xl p-4 md:p-6 text-center hover:border-primary/30 transition-colors shadow-md">
               <CheckCircle className="w-6 h-6 md:w-8 md:h-8 text-[#27AE60] mx-auto mb-2" />
               <p className="text-xl md:text-2xl font-black text-[#27AE60]">100%</p>
-              <p className="text-xs md:text-sm text-muted-foreground mt-1">Satisfação</p>
+              <p className="text-xs md:text-sm text-muted-foreground mt-1">SatisfaÃ§Ã£o</p>
             </div>
 
             <div className="bg-white border border-border rounded-2xl p-4 md:p-6 text-center hover:border-primary/30 transition-colors shadow-md">

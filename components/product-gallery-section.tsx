@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import Image from "next/image"
 import { useRef, useState } from "react"
@@ -7,8 +7,10 @@ const galleryItems = [
   { src: "/images/produto-fotos-optimized/1.jpg" },
   { src: "/images/produto-fotos-optimized/2.jpg" },
   { src: "/images/produto-fotos-optimized/3.jpg" },
+  { src: "/images/produto-fotos-optimized/4.jpg" },
   { src: "/images/produto-fotos-optimized/5.jpg" },
-  { src: "/images/produto-fotos-optimized/8.jpg" },
+  { src: "/images/produto-fotos-optimized/6.png" },
+  { src: "/images/produto-fotos-optimized/7.png" },
 ]
 
 export function ProductGallerySection() {
@@ -26,11 +28,9 @@ export function ProductGallerySection() {
             veja de perto
           </span>
           <h2 className="text-3xl md:text-5xl font-black text-foreground mb-3 text-balance">
-            Detalhes do <span className="text-primary">DREAME H12 PRO</span>
+            Detalhes da <span className="text-primary">Vassoura Inteligente 2 em 1</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-sm md:text-base">
-            Visualize o aspirador completo antes de decidir o kit. O foco é garantir o melhor preço no DREAME H12 PRO.
-          </p>
+          <p className="text-muted-foreground max-w-2xl mx-auto text-sm md:text-base">Veja todos os detalhes antes de decidir. O foco e garantir a melhor escolha para sua limpeza.</p>
         </div>
 
         <div className="grid gap-6 lg:grid-cols-[220px_1fr] items-start">
@@ -46,7 +46,7 @@ export function ProductGallerySection() {
                 <div className="aspect-square bg-muted relative">
                   <Image
                     src={item.src}
-                    alt="DREAME H12 PRO"
+                    alt="Vassoura de Chao Inteligente 2 em 1"
                     fill
                     className="object-cover"
                     sizes="(min-width: 1024px) 200px, (min-width: 768px) 160px, 120px"
@@ -73,7 +73,7 @@ export function ProductGallerySection() {
               >
                 <Image
                   src={galleryItems[activeIndex].src}
-                  alt="DREAME H12 PRO"
+                  alt="Vassoura de Chao Inteligente 2 em 1"
                   fill
                   className="object-contain select-none"
                   sizes="(min-width: 1280px) 900px, (min-width: 1024px) 720px, (min-width: 768px) 640px, 100vw"
