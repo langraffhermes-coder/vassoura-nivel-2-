@@ -1,10 +1,10 @@
-﻿import { Clock, Home, Sparkles, Shield, Smile, ArrowRight, Droplets } from "lucide-react"
+import { Clock, Home, Sparkles, Shield, Smile, ArrowRight, Droplets } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const benefits = [
   {
     icon: Sparkles,
-    title: "Sucacao Potente",
+    title: "Sucacao potente",
     description: "Motor de 20.000 rpm para remover poeira e sujeira com precisao.",
     highlight: "20.000 rpm",
     color: "text-primary",
@@ -12,31 +12,31 @@ const benefits = [
   },
   {
     icon: Smile,
-    title: "Operacao Ultrasilenciosa",
-    description: "Limpeza leve e discreta, sem interromper o descanso ou trabalho.",
+    title: "Operacao ultrasilenciosa",
+    description: "Limpeza leve e discreta, sem interromper descanso ou trabalho.",
     highlight: "Silenciosa",
     color: "text-[#00BFA6]",
     bgColor: "bg-[#00BFA6]/10",
   },
   {
     icon: Home,
-    title: "2 em 1: Varre e Aspira",
-    description: "Combina varredora e sucao em um unico aparelho.",
+    title: "2 em 1: varre e aspira",
+    description: "Combina varredura e sucao em um unico aparelho.",
     highlight: "Praticidade total",
     color: "text-[#00BFA6]",
     bgColor: "bg-[#00BFA6]/10",
   },
   {
     icon: Shield,
-    title: "Material Duravel",
-    description: "ABS de alta qualidade com escovas robustas e design inteligente nas pontas.",
+    title: "Material duravel",
+    description: "ABS de alta qualidade com escovas robustas e pontas inteligentes.",
     highlight: "Mais durabilidade",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
   {
     icon: Droplets,
-    title: "Descarte por Botao",
+    title: "Descarte por botao",
     description: "Reservatorio de po com descarte pratico e seguro.",
     highlight: "Sem sujeira nas maos",
     color: "text-[#27AE60]",
@@ -44,7 +44,7 @@ const benefits = [
   },
   {
     icon: Clock,
-    title: "USB Recarregavel",
+    title: "USB recarregavel",
     description: "Bateria 2000mAh para uso em quartos, salas, escritorios e hoteis.",
     highlight: "Portatil",
     color: "text-[#00BFA6]",

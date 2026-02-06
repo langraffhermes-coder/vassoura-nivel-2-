@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import * as React from 'react'
 import * as SheetPrimitive from '@radix-ui/react-dialog'
@@ -50,7 +50,7 @@ function SheetContent({
   side = 'right',
   ...props
 }: React.ComponentProps<typeof SheetPrimitive.Content> & {
-  side?: 'top' | 'right' | 'bottom' | 'left'
+  side: 'top' | 'right' | 'bottom' | 'left'
 }) {
   return (
     <SheetPortal>

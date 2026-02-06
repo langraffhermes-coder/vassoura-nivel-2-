@@ -8,32 +8,29 @@ const faqs = [
   {
     question: "A vassoura inteligente 2 em 1 realmente funciona?",
     answer:
-      "Sim. Ela combina varredora e sucao em um unico aparelho, com motor de 20.000 rpm para remover poeira e sujeira com precisao.",
+      "Sim. Ela combina varredora e sucção em um único aparelho, com motor de 20.000 rpm para remover poeira e sujeira com precisão.",
   },
   {
-    question: "Quanto tempo dura a bateria na pratica?",
+    question: "Quanto tempo dura a bateria na prática?",
     answer:
-      "A autonomia varia conforme o uso e o nivel de sujeira. A bateria de polimero de litio 18650 (2000mAh) e recarregavel via USB.",
+      "A autonomia varia conforme o uso e o nível de sujeira. A bateria de polímero de lítio 18650 (2000mAh) é recarregável via USB.",
   },
   {
-    question: "Ela e silenciosa?",
-    answer:
-      "Sim. A operacao e ultrasilenciosa, ideal para limpar sem incomodar o descanso ou o trabalho.",
+    question: "Ela é silenciosa?",
+    answer: "Sim. A operação é ultrasilenciosa, ideal para limpar sem incomodar o descanso ou o trabalho.",
   },
   {
     question: "Serve para quais ambientes?",
     answer:
-      "Indicada para quartos, salas, escritorios e hoteis. Funciona muito bem em pisos frios, madeira, ceramica, laminado e azulejo.",
+      "Indicada para quartos, salas, escritórios e hotéis. Funciona muito bem em pisos frios, madeira, cerâmica, laminado e azulejo.",
   },
   {
     question: "O que vem na embalagem?",
-    answer:
-      "1 cabeca de vassoura com bateria inclusa, 4 hastes extensoras, 1 manual e 1 cabo de dados USB.",
+    answer: "1 cabeça de vassoura com bateria inclusa, 4 hastes extensoras, 1 manual e 1 cabo de dados USB.",
   },
   {
     question: "Como descartar a sujeira?",
-    answer:
-      "O reservatorio de po tem descarte por botao, rapido e pratico.",
+    answer: "O reservatório de pó tem descarte por botão, rápido e prático.",
   },
 ]
 
@@ -76,10 +73,10 @@ export function FaqSection() {
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-12">
           <span className="inline-block text-[#00BFA6] font-semibold text-sm tracking-wider uppercase mb-4">
-            DÃšVIDAS FREQUENTES
+            DÚVIDAS FREQUENTES
           </span>
           <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6">
-            Ainda Tem <span className="text-primary">DÃºvidas</span>?
+            Ainda Tem <span className="text-primary">Dúvidas</span>?
           </h2>
           <p className="text-muted-foreground text-lg">Respondemos as perguntas mais comuns dos nossos clientes</p>
         </div>
@@ -89,7 +86,6 @@ export function FaqSection() {
             <FaqItem key={index} question={faq.question} answer={faq.answer} />
           ))}
         </div>
-
       </div>
     </section>
   )

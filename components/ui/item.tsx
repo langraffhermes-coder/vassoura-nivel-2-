@@ -1,4 +1,4 @@
-﻿import * as React from 'react'
+import * as React from 'react'
 import { Slot } from '@radix-ui/react-slot'
 import { cva, type VariantProps } from 'class-variance-authority'
 
@@ -58,8 +58,8 @@ function Item({
   asChild = false,
   ...props
 }: React.ComponentProps<'div'> &
-  VariantProps<typeof itemVariants> & { asChild?: boolean }) {
-  const Comp = asChild ? Slot : 'div'
+  VariantProps<typeof itemVariants> & { asChild: boolean }) {
+  const Comp = asChild  Slot : 'div'
   return (
     <Comp
       data-slot="item"

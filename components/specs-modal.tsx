@@ -13,48 +13,48 @@ export function SpecsModal() {
           className="border-2 border-primary text-primary hover:bg-primary/10 font-bold bg-transparent"
         >
           <Info className="w-5 h-5 mr-2" />
-          Ver Todas as Especificacoes
+          Ver Todas as Especificações
         </Button>
       </DialogTrigger>
       <DialogContent className="max-w-4xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
           <DialogTitle className="text-2xl font-black text-foreground">
-            Especificacoes Tecnicas - Vassoura Inteligente 2 em 1
+            Especificações Técnicas - Vassoura Inteligente 2 em 1
           </DialogTitle>
         </DialogHeader>
 
         <div className="space-y-8 mt-6">
-          {/* Caracteristicas Especiais */}
+          {/* Características Especiais */}
           <div className="bg-primary/5 border-2 border-primary/20 rounded-xl p-6">
             <h3 className="text-xl font-bold text-primary mb-4 flex items-center gap-2">
               <Check className="w-6 h-6" />
-              Caracteristicas Especiais
+              Características Especiais
             </h3>
             <ul className="space-y-3 text-foreground">
               <li className="flex items-start gap-3">
                 <Check className="w-5 h-5 text-[#27AE60] flex-shrink-0 mt-0.5" />
-                <span>Sucacao potente com motor de 20.000 rpm</span>
+                <span>Sucção potente com motor de 20.000 rpm</span>
               </li>
               <li className="flex items-start gap-3">
                 <Check className="w-5 h-5 text-[#27AE60] flex-shrink-0 mt-0.5" />
-                <span>Operacao ultrasilenciosa para limpeza discreta</span>
+                <span>Operação ultrasilenciosa para limpeza discreta</span>
               </li>
               <li className="flex items-start gap-3">
                 <Check className="w-5 h-5 text-[#27AE60] flex-shrink-0 mt-0.5" />
-                <span>ABS duravel com escovas robustas e pontas inteligentes</span>
+                <span>ABS durável com escovas robustas e pontas inteligentes</span>
               </li>
               <li className="flex items-start gap-3">
                 <Check className="w-5 h-5 text-[#27AE60] flex-shrink-0 mt-0.5" />
-                <span>Reservatorio de po com descarte por botao</span>
+                <span>Reservatório de pó com descarte por botão</span>
               </li>
               <li className="flex items-start gap-3">
                 <Check className="w-5 h-5 text-[#27AE60] flex-shrink-0 mt-0.5" />
-                <span>Bateria recarregavel via USB</span>
+                <span>Bateria recarregável via USB</span>
               </li>
             </ul>
           </div>
 
-          {/* Grid de Especificacoes */}
+          {/* Grid de Especificações */}
           <div className="grid md:grid-cols-2 gap-6">
             {/* Detalhes do Produto */}
             <div className="space-y-4">
@@ -62,7 +62,7 @@ export function SpecsModal() {
               <div className="space-y-3 text-sm">
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Tipo de item:</span>
-                  <span className="font-semibold text-foreground">Aspirador de po 2 em 1</span>
+                  <span className="font-semibold text-foreground">Vassoura de chão 2 em 1</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Material:</span>
@@ -78,7 +78,7 @@ export function SpecsModal() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Descarte:</span>
-                  <span className="font-semibold text-foreground">Reservatorio com botao</span>
+                  <span className="font-semibold text-foreground">Reservatório com botão</span>
                 </div>
               </div>
             </div>
@@ -92,27 +92,27 @@ export function SpecsModal() {
                   <span className="font-semibold text-foreground">20.000 rpm/min</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-muted-foreground">Operacao:</span>
+                  <span className="text-muted-foreground">Operação:</span>
                   <span className="font-semibold text-foreground">Ultrasilenciosa</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-muted-foreground">Funcao:</span>
+                  <span className="text-muted-foreground">Função:</span>
                   <span className="font-semibold text-foreground">Varre e aspira (2 em 1)</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Bateria:</span>
-                  <span className="font-semibold text-foreground">Polimero de litio 18650 2000mAh</span>
+                  <span className="font-semibold text-foreground">Polímero de lítio 18650 2000mAh</span>
                 </div>
               </div>
             </div>
 
-            {/* Especificacoes Eletricas */}
+            {/* Especificações Elétricas */}
             <div className="space-y-4">
-              <h3 className="text-lg font-bold text-foreground border-b-2 border-primary pb-2">Especificacoes Eletricas</h3>
+              <h3 className="text-lg font-bold text-foreground border-b-2 border-primary pb-2">Especificações Elétricas</h3>
               <div className="space-y-3 text-sm">
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Fonte de energia:</span>
-                  <span className="font-semibold text-foreground">Bateria recarregavel</span>
+                  <span className="font-semibold text-foreground">Bateria recarregável</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Recarga:</span>
@@ -121,9 +121,9 @@ export function SpecsModal() {
               </div>
             </div>
 
-            {/* Dimensoes */}
+            {/* Dimensões */}
             <div className="space-y-4">
-              <h3 className="text-lg font-bold text-foreground border-b-2 border-primary pb-2">Dimensoes</h3>
+              <h3 className="text-lg font-bold text-foreground border-b-2 border-primary pb-2">Dimensões</h3>
               <div className="space-y-3 text-sm">
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Comprimento:</span>
@@ -134,18 +134,18 @@ export function SpecsModal() {
                   <span className="font-semibold text-foreground">aprox. 1112 g</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-muted-foreground">Portatil:</span>
+                  <span className="text-muted-foreground">Portátil:</span>
                   <span className="font-semibold text-foreground">Sim</span>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Superficies e Usos */}
+          {/* Superfícies e Usos */}
           <div className="bg-[#F5F7FA] rounded-xl p-6">
-            <h3 className="text-lg font-bold text-foreground mb-4">Superficies Recomendadas</h3>
+            <h3 className="text-lg font-bold text-foreground mb-4">Superfícies Recomendadas</h3>
             <div className="flex flex-wrap gap-3">
-              {["Pisos frios", "Madeira", "Azulejo", "Ceramica", "Laminado", "Pisos duros"].map((surface) => (
+              {["Pisos frios", "Madeira", "Azulejo", "Cerâmica", "Laminado", "Pisos duros"].map((surface) => (
                 <span
                   key={surface}
                   className="bg-white border border-primary/30 px-4 py-2 rounded-lg text-sm font-medium text-foreground"
@@ -156,17 +156,17 @@ export function SpecsModal() {
             </div>
           </div>
 
-          {/* Componentes Incluidos */}
+          {/* Componentes Incluídos */}
           <div className="bg-[#00BFA6]/5 border border-[#00BFA6]/20 rounded-xl p-6">
-            <h3 className="text-lg font-bold text-foreground mb-4">Componentes Incluidos</h3>
+            <h3 className="text-lg font-bold text-foreground mb-4">Componentes Incluídos</h3>
             <div className="grid sm:grid-cols-2 gap-3 text-sm">
               <div className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-[#27AE60]" />
-                <span>1 x Cabeca de vassoura (bateria inclusa)</span>
+                <span>1 x Cabeça de vassoura (bateria inclusa)</span>
               </div>
               <div className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-[#27AE60]" />
-                <span>4 x Hastes extensoras (cabo preto, verde aleatorio)</span>
+                <span>4 x Hastes extensoras (cabo preto, verde aleatório)</span>
               </div>
               <div className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-[#27AE60]" />

@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import { useEffect, useState } from "react"
 import { createPortal } from "react-dom"
@@ -64,10 +64,10 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
           <div className="relative z-10">
             <div className="flex items-center gap-2 mb-2">
               <Zap className="w-6 h-6 text-yellow-300" />
-              <span className="font-black text-lg">OFERTA IMPERDÃVEL!</span>
+              <span className="font-black text-lg">OFERTA IMPERDÍVEL!</span>
             </div>
             <h3 id="exit-intent-title" className="text-2xl font-black mb-1">Desconto Extra Exclusivo!</h3>
-            <p className="text-white/90 text-sm">Aproveite esta oportunidade Ãºnica para economizar ainda mais</p>
+            <p className="text-white/90 text-sm">Aproveite esta oportunidade única para economizar ainda mais</p>
           </div>
         </div>
 
@@ -110,15 +110,15 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
           <div className="space-y-2 text-sm">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-[#27AE60] rounded-full" />
-              <span>Frete GRÃTIS para todo Brasil</span>
+              <span>Frete GRÁTIS para todo Brasil</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-[#27AE60] rounded-full" />
-              <span>Garantia de 1 ano + Suporte em portuguÃªs</span>
+              <span>Garantia de 1 ano + Suporte em português</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-[#27AE60] rounded-full" />
-              <span>SatisfaÃ§Ã£o garantida ou seu dinheiro de volta</span>
+              <span>Satisfação garantida ou seu dinheiro de volta</span>
             </div>
           </div>
 
@@ -129,7 +129,7 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
               onClick={onClose}
               className="flex-1 border-border text-muted-foreground hover:bg-muted"
             >
-              NÃ£o, obrigado
+              Não, obrigado
             </Button>
             <Button
               onClick={onAccept}
@@ -140,7 +140,7 @@ export function ExitIntentModal({ isOpen, onClose, onAccept }: ExitIntentModalPr
           </div>
 
           <p className="text-xs text-center text-muted-foreground mt-2">
-            âš¡ Cupom vÃ¡lido apenas para esta sessÃ£o
+             Cupom válido apenas para esta sessão
           </p>
         </div>
       </div>

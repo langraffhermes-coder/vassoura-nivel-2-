@@ -2,28 +2,28 @@
 
 const problems = [
   {
-    text: "Passa HORAS limpando e a casa nunca fica realmente limpa?",
-    emotion: "frustraÃ§Ã£o",
+    text: "Passa horas limpando e a casa nunca fica realmente limpa?",
+    emotion: "frustração",
   },
   {
-    text: "Aspirador PESADO que causa dor nas costas e nos braÃ§os?",
+    text: "Vassoura pesada que causa dor nas costas e nos braços?",
     emotion: "dor",
   },
   {
-    text: "FIO que enrosca, nÃ£o alcanÃ§a os cantos e limita seus movimentos?",
-    emotion: "irritaÃ§Ã£o",
+    text: "Fio que enrosca, não alcança os cantos e limita seus movimentos?",
+    emotion: "irritação",
   },
   {
-    text: "Sujeira que o vassoura comum SIMPLESMENTE nÃ£o consegue puxar?",
-    emotion: "decepÃ§Ã£o",
+    text: "Sujeira que a vassoura comum simplesmente não consegue puxar?",
+    emotion: "decepção",
   },
   {
-    text: "Pelos de PET espalhados pelo sofÃ¡, cama e tapetes?",
+    text: "Pelos de pet espalhados pelo sofá, cama e tapetes?",
     emotion: "vergonha",
   },
   {
-    text: "ALERGIAS constantes por causa de Ã¡caros e poeira no ar?",
-    emotion: "preocupaÃ§Ã£o",
+    text: "Alergias constantes por causa de ácaros e poeira no ar?",
+    emotion: "preocupação",
   },
 ]
 
@@ -33,14 +33,14 @@ export function ProblemSection() {
       <div className="max-w-4xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 bg-[#E53935]/10 border border-[#E53935]/30 text-[#E53935] px-4 py-2 rounded-full text-sm font-medium mb-6">
           <AlertTriangle className="w-4 h-4" />
-          ATENÃ‡ÃƒO: ISSO PODE ESTAR ACONTECENDO COM VOCÃŠS
+          ATENÇÃO: ISSO PODE ESTAR ACONTECENDO COM VOCÊ
         </div>
 
         <h2 className="text-3xl md:text-5xl font-black text-foreground mb-4 text-balance">
-          VocÃª <span className="text-primary">Reconhece</span> Alguma Dessas SituaÃ§Ãµes?
+          Você <span className="text-primary">Reconhece</span> Alguma Dessas Situações?
         </h2>
         <p className="text-muted-foreground text-lg mb-12">
-          Se vocÃª marcou "sim" para pelo menos UMA dessas, continue lendo...
+          Se você marcou "sim" para pelo menos uma dessas, continue lendo...
         </p>
 
         <div className="grid gap-4 max-w-2xl mx-auto">
@@ -59,10 +59,10 @@ export function ProblemSection() {
 
         <div className="mt-12 p-6 bg-primary/5 border border-primary/20 rounded-2xl">
           <p className="text-2xl md:text-3xl font-bold text-foreground">
-            Se vocÃª disse <span className="text-[#E53935]">"SIM"</span> para qualquer uma dessas...
+            Se você disse <span className="text-[#E53935]">"SIM"</span> para qualquer uma dessas...
           </p>
           <p className="text-xl text-muted-foreground mt-2">
-            A culpa <strong className="text-foreground">NÃƒO Ã‰ SUA.</strong> Ã‰ do seu vassoura atual.
+            A culpa <strong className="text-foreground">NÃO É SUA.</strong> É da sua vassoura atual.
           </p>
         </div>
       </div>

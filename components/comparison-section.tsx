@@ -1,14 +1,14 @@
-﻿import { X, Check } from "lucide-react"
+import { X, Check } from "lucide-react"
 
 const comparisons = [
-  { feature: "Sem fio", dreame: true, others: false },
-  { feature: "2 em 1 (varre e aspira)", dreame: true, others: false },
-  { feature: "Motor 20.000 rpm", dreame: true, others: false },
-  { feature: "Operacao ultrasilenciosa", dreame: true, others: false },
-  { feature: "Descarte por botao", dreame: true, others: false },
-  { feature: "USB recarregavel", dreame: true, others: false },
-  { feature: "Material ABS duravel", dreame: true, others: false },
-  { feature: "Leve (aprox. 1112 g)", dreame: true, others: false },
+  { feature: "Sem fio com bateria USB (mobilidade total)", dreame: true, others: false },
+  { feature: "2 em 1: varre e aspira no mesmo movimento", dreame: true, others: false },
+  { feature: "Motor 20.000 rpm para sujeira fina", dreame: true, others: false },
+  { feature: "Operacao silenciosa para uso diario", dreame: true, others: false },
+  { feature: "Reservatorio com descarte por botao, sem contato", dreame: true, others: false },
+  { feature: "Bateria 2000mAh recarregavel via USB", dreame: true, others: false },
+  { feature: "Alcance ate 110 cm com hastes extensoras", dreame: true, others: false },
+  { feature: "Leve: 1,1 kg para limpeza confortavel", dreame: true, others: false },
 ]
 
 export function ComparisonSection() {
@@ -20,7 +20,7 @@ export function ComparisonSection() {
             COMPARATIVO
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-black text-foreground mb-4 md:mb-6 text-balance px-2">
-            Por que a Vassoura Inteligente e <span className="text-primary">Diferente</span>?
+            Por que a Vassoura Inteligente e <span className="text-primary">Diferente</span>
           </h2>
         </div>
 
@@ -58,7 +58,7 @@ export function ComparisonSection() {
         </div>
 
         <p className="mt-6 md:mt-8 text-center text-muted-foreground text-xs md:text-sm px-2">
-          *Baseado em comparacao com vassouras comuns disponiveis no mercado
+          *Comparacao direta com vassouras comuns disponiveis no mercado
         </p>
       </div>
     </section>

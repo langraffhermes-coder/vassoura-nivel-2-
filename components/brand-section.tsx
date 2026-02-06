@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import { ShieldCheck, Headphones, Truck, BadgeCheck } from "lucide-react"
 

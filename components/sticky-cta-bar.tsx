@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import { Button } from "@/components/ui/button"
 import { ShoppingCart, X, Flame, Droplets, Sparkles } from "lucide-react"
@@ -93,7 +93,7 @@ export function StickyCtaBar() {
             {/* Efeito de shimmer */}
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
             
-            {/* ConteÃºdo do botÃ£o mobile-optimized */}
+            {/* Conteúdo do botão mobile-optimized */}
             <div className="relative flex items-center justify-center gap-1 sm:gap-2 md:gap-3">
               <ShoppingCart className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 flex-shrink-0" />
               

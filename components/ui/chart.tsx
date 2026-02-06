@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import * as React from 'react'
 import * as RechartsPrimitive from 'recharts'
@@ -10,11 +10,11 @@ const THEMES = { light: '', dark: '.dark' } as const
 
 export type ChartConfig = {
   [k in string]: {
-    label?: React.ReactNode
-    icon?: React.ComponentType
+    label: React.ReactNode
+    icon: React.ComponentType
   } & (
-    | { color?: string; theme?: never }
-    | { color?: never; theme: Record<keyof typeof THEMES, string> }
+    | { color: string; theme: never }
+    | { color: never; theme: Record<keyof typeof THEMES, string> }
   )
 }
 
@@ -88,9 +88,9 @@ ${prefix} [data-chart=${id}] {
 ${colorConfig
   .map(([key, itemConfig]) => {
     const color =
-      itemConfig.theme?.[theme as keyof typeof itemConfig.theme] ||
+      itemConfig.theme.[theme as keyof typeof itemConfig.theme] ||
       itemConfig.color
-    return color ? `  --color-${key}: ${color};` : null
+    return color  `  --color-${key}: ${color};` : null
   })
   .join('\n')}
 }
@@ -120,26 +120,26 @@ function ChartTooltipContent({
   labelKey,
 }: React.ComponentProps<typeof RechartsPrimitive.Tooltip> &
   React.ComponentProps<'div'> & {
-    hideLabel?: boolean
-    hideIndicator?: boolean
-    indicator?: 'line' | 'dot' | 'dashed'
-    nameKey?: string
-    labelKey?: string
+    hideLabel: boolean
+    hideIndicator: boolean
+    indicator: 'line' | 'dot' | 'dashed'
+    nameKey: string
+    labelKey: string
   }) {
   const { config } = useChart()
 
   const tooltipLabel = React.useMemo(() => {
-    if (hideLabel || !payload?.length) {
+    if (hideLabel || !payload.length) {
       return null
     }
 
     const [item] = payload
-    const key = `${labelKey || item?.dataKey || item?.name || 'value'}`
+    const key = `${labelKey || item.dataKey || item.name || 'value'}`
     const itemConfig = getPayloadConfigFromPayload(config, item, key)
     const value =
       !labelKey && typeof label === 'string'
-        ? config[label as keyof typeof config]?.label || label
-        : itemConfig?.label
+         config[label as keyof typeof config].label || label
+        : itemConfig.label
 
     if (labelFormatter) {
       return (
@@ -164,7 +164,7 @@ function ChartTooltipContent({
     labelKey,
   ])
 
-  if (!active || !payload?.length) {
+  if (!active || !payload.length) {
     return null
   }
 
@@ -177,7 +177,7 @@ function ChartTooltipContent({
         className,
       )}
     >
-      {!nestLabel ? tooltipLabel : null}
+      {!nestLabel  tooltipLabel : null}
       <div className="grid gap-1.5">
         {payload.map((item, index) => {
           const key = `${nameKey || item.name || item.dataKey || 'value'}`
@@ -192,11 +192,11 @@ function ChartTooltipContent({
                 indicator === 'dot' && 'items-center',
               )}
             >
-              {formatter && item?.value !== undefined && item.name ? (
+              {formatter && item.value !== undefined && item.name  (
                 formatter(item.value, item.name, item, index, item.payload)
               ) : (
                 <>
-                  {itemConfig?.icon ? (
+                  {itemConfig.icon  (
                     <itemConfig.icon />
                   ) : (
                     !hideIndicator && (
@@ -223,13 +223,13 @@ function ChartTooltipContent({
                   <div
                     className={cn(
                       'flex flex-1 justify-between leading-none',
-                      nestLabel ? 'items-end' : 'items-center',
+                      nestLabel  'items-end' : 'items-center',
                     )}
                   >
                     <div className="grid gap-1.5">
-                      {nestLabel ? tooltipLabel : null}
+                      {nestLabel  tooltipLabel : null}
                       <span className="text-muted-foreground">
-                        {itemConfig?.label || item.name}
+                        {itemConfig.label || item.name}
                       </span>
                     </div>
                     {item.value && (
@@ -258,12 +258,12 @@ function ChartLegendContent({
   nameKey,
 }: React.ComponentProps<'div'> &
   Pick<RechartsPrimitive.LegendProps, 'payload' | 'verticalAlign'> & {
-    hideIcon?: boolean
-    nameKey?: string
+    hideIcon: boolean
+    nameKey: string
   }) {
   const { config } = useChart()
 
-  if (!payload?.length) {
+  if (!payload.length) {
     return null
   }
 
@@ -271,7 +271,7 @@ function ChartLegendContent({
     <div
       className={cn(
         'flex items-center justify-center gap-4',
-        verticalAlign === 'top' ? 'pb-3' : 'pt-3',
+        verticalAlign === 'top'  'pb-3' : 'pt-3',
         className,
       )}
     >
@@ -286,7 +286,7 @@ function ChartLegendContent({
               '[&>svg]:text-muted-foreground flex items-center gap-1.5 [&>svg]:h-3 [&>svg]:w-3'
             }
           >
-            {itemConfig?.icon && !hideIcon ? (
+            {itemConfig.icon && !hideIcon  (
               <itemConfig.icon />
             ) : (
               <div
@@ -296,7 +296,7 @@ function ChartLegendContent({
                 }}
               />
             )}
-            {itemConfig?.label}
+            {itemConfig.label}
           </div>
         )
       })}
@@ -318,7 +318,7 @@ function getPayloadConfigFromPayload(
     'payload' in payload &&
     typeof payload.payload === 'object' &&
     payload.payload !== null
-      ? payload.payload
+       payload.payload
       : undefined
 
   let configLabelKey: string = key
@@ -339,7 +339,7 @@ function getPayloadConfigFromPayload(
   }
 
   return configLabelKey in config
-    ? config[configLabelKey]
+     config[configLabelKey]
     : config[key as keyof typeof config]
 }
 

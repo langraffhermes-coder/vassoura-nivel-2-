@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import Image from "next/image"
 import { useEffect, useState } from "react"
@@ -25,7 +25,7 @@ export function HeroSection() {
         <div className="flex items-center gap-2 md:gap-3">
           <div className="relative w-16 h-16 md:w-20 md:h-20">
             <Image
-              src="/placeholder-logo.png"
+              src="/images/logo/Gemini_Generated_Image_asm2ylasm2ylasm2.png"
               alt="Vassoura Inteligente"
               fill
               className="object-contain"
@@ -75,9 +75,9 @@ export function HeroSection() {
         </h1>
 
         <p className="mt-3 md:mt-4 text-base sm:text-lg md:text-xl lg:text-2xl text-[#AAB4C3] max-w-3xl leading-relaxed text-pretty px-2">
-          Com a <strong className="text-white font-bold">Vassoura de Chao Inteligente Sem Fio 2 em 1</strong>, voce
-          <strong className="text-[#00BFA6]"> varre e aspira ao mesmo tempo</strong>, com motor de 20.000 rpm, operacao
-          ultrasilenciosa e bateria recarregavel via USB.
+          Com a <strong className="text-white font-bold">Vassoura de Chão Inteligente Sem Fio 2 em 1</strong>, você
+          <strong className="text-[#00BFA6]"> varre e aspira ao mesmo tempo</strong>, com motor de 20.000 rpm, operação
+          ultrasilenciosa e bateria recarregável via USB.
         </p>
 
         <div className="mt-3 md:mt-4 flex items-center justify-center gap-2 md:gap-3 text-[#AAB4C3] px-2">
@@ -94,7 +94,7 @@ export function HeroSection() {
             allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture"
             allowFullScreen
             className="h-full w-full"
-            title="Vassoura Inteligente 2 em 1 - Apresentacao"
+            title="Vassoura Inteligente 2 em 1 - Apresentação"
             style={{ border: "none" }}
           />
         </div>

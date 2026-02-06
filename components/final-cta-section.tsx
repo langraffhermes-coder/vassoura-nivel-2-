@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
@@ -11,13 +11,13 @@ export function FinalCtaSection() {
     <section className="py-16 sm:py-20 px-4 sm:px-6 bg-gradient-to-b from-white to-[#F5F7FA]">
       <div className="max-w-4xl mx-auto text-center">
         <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6 text-balance px-1">
-          Voce Tem <span className="text-primary">2 Opcoes</span> Agora
+          Você Tem <span className="text-primary">2 Opções</span> Agora
         </h2>
 
         <div className="grid md:grid-cols-2 gap-6 sm:gap-8 my-10 sm:my-12">
           {/* Option 1 - Bad Choice */}
           <div className="bg-white border border-border rounded-2xl p-6 sm:p-8 text-left opacity-60">
-            <h3 className="text-lg sm:text-xl font-bold text-muted-foreground mb-4">Opcao 1: Fechar esta pagina</h3>
+            <h3 className="text-lg sm:text-xl font-bold text-muted-foreground mb-4">Opção 1: Fechar esta página</h3>
             <ul className="space-y-3 text-sm sm:text-base text-muted-foreground">
               <li>Continuar com dor nas costas</li>
               <li>Continuar gastando com limpeza ineficiente</li>
@@ -32,15 +32,15 @@ export function FinalCtaSection() {
                 ESCOLHA INTELIGENTE
               </span>
             </div>
-            <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">Opcao 2: Garantir sua Vassoura Inteligente 2 em 1</h3>
+            <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">Opção 2: Garantir sua Vassoura Inteligente 2 em 1</h3>
             <ul className="space-y-3 sm:space-y-4 text-foreground text-sm sm:text-base">
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                Limpeza rapida e eficiente
+                Limpeza rápida e eficiente
               </li>
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                Operacao silenciosa
+                Operação silenciosa
               </li>
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
@@ -48,11 +48,11 @@ export function FinalCtaSection() {
               </li>
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                Descarte por botao
+                Descarte por botão
               </li>
               <li className="flex items-center gap-2">
                 <Star className="w-4 h-4 text-[#00BFA6]" />
-                USB recarregavel
+                USB recarregável
               </li>
             </ul>
           </div>
@@ -74,13 +74,13 @@ export function FinalCtaSection() {
             </span>
             <span className="flex items-center gap-2">
               <Truck className="w-4 h-4 text-[#27AE60]" />
-              Frete gratis
+              Frete grátis
             </span>
           </div>
         </div>
 
         <p className="mt-12 text-muted-foreground text-sm max-w-xl mx-auto">
-          P.S.: Esta oferta e valida apenas enquanto durar o estoque promocional.
+          P.S.: Esta oferta é válida apenas enquanto durar o estoque promocional.
         </p>
 
         <div className="mt-10 flex flex-col items-center gap-4">
@@ -98,7 +98,7 @@ export function FinalCtaSection() {
             <div className="bg-white border border-border rounded-lg p-2 shadow-sm">
               <Image
                 src="https://blog.mundolipedema.com.br/wp-content/uploads/2022/06/certificado1-1024x1024.png"
-                alt="Certificado de seguranca"
+                alt="Certificado de segurança"
                 width={48}
                 height={48}
                 loading="lazy"

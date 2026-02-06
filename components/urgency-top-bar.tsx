@@ -13,14 +13,13 @@ type UrgencySnapshot = {
 
 type Listener = () => void
 
-// nova versÃ£o para resetar estado anterior e alinhar estoque/tempo
 const STORAGE_KEY = "dreame-urgency-state-v4"
 
 const rand = (min: number, max: number) => Math.floor(Math.random() * (max - min + 1)) + min
 
 function createSnapshot(): UrgencySnapshot {
   const now = Date.now()
-  const endsAt = now + rand(110, 170) * 60 * 1000 // janela maior para a oferta
+  const endsAt = now + rand(110, 170) * 60 * 1000
   const initialStock = 140
   const stockCount = initialStock
   const minStock = 60
@@ -130,30 +129,24 @@ const sharedState = {
     if (this.salesTimeoutId) return
 
     const scheduleSale = () => {
-      // LÃ³gica progressiva de diminuiÃ§Ã£o do estoque
       const currentStock = this.state.stockCount
       const initialStock = this.state.initialStock
       const minStock = this.state.minStock
-      
-      // Calcula a porcentagem de estoque restante
+
       const stockPercentage = ((currentStock - minStock) / (initialStock - minStock)) * 100
-      
+
       let delay: number
-      
+
       if (stockPercentage > 70) {
-        // Estoque alto (140-84): vende rÃ¡pido (30-50s)
         delay = 30000 + Math.random() * 20000
       } else if (stockPercentage > 40) {
-        // Estoque mÃ©dio (84-72): velocidade mÃ©dia (45-75s)
         delay = 45000 + Math.random() * 30000
       } else if (stockPercentage > 20) {
-        // Estoque baixo (72-66): mais lento (60-120s)
         delay = 60000 + Math.random() * 60000
       } else {
-        // Estoque crÃ­tico (66-60): muito lento (90-180s)
         delay = 90000 + Math.random() * 90000
       }
-      
+
       this.salesTimeoutId = window.setTimeout(() => {
         if (this.state.stockCount > this.state.minStock) {
           this.updateStock(this.state.stockCount - 1)
@@ -200,7 +193,7 @@ export function UrgencyTopBar() {
       setViewerCount(sharedState.viewerCount)
       setStockCount(sharedState.stockCount)
     })
-    
+
     return () => {
       unsubscribe()
     }
@@ -211,7 +204,6 @@ export function UrgencyTopBar() {
   return (
     <div className="fixed top-0 left-0 right-0 bg-gradient-to-r from-[#E53935] to-[#C62828] z-[100] py-2 md:py-2.5 px-3 md:px-4 shadow-xl border-b border-white/10">
       <div className="max-w-6xl mx-auto flex items-center justify-center gap-2 sm:gap-4 md:gap-8 flex-wrap text-white text-xs sm:text-sm">
-        {/* Timer */}
         <div className="flex items-center gap-1.5 md:gap-2">
           <Flame className="w-3 h-3 md:w-4 md:h-4 animate-pulse flex-shrink-0" />
           <span className="font-bold whitespace-nowrap hidden sm:inline">OFERTA ENCERRA EM:</span>
@@ -227,7 +219,6 @@ export function UrgencyTopBar() {
 
         <div className="hidden sm:block w-px h-3 md:h-4 bg-white/30" />
 
-        {/* Viewers */}
         <div className="flex items-center gap-1.5 md:gap-2">
           <Eye className="w-3 h-3 md:w-4 md:h-4 flex-shrink-0" />
           <span className="w-1.5 h-1.5 md:w-2 md:h-2 bg-green-400 rounded-full animate-pulse flex-shrink-0" />
@@ -238,7 +229,6 @@ export function UrgencyTopBar() {
 
         <div className="hidden md:block w-px h-4 bg-white/30" />
 
-        {/* Stock warning */}
         <div className="hidden md:flex items-center gap-2">
           <Clock className="w-4 h-4" />
           <span>

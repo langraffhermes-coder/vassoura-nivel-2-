@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import * as React from 'react'
 import { Command as CommandPrimitive } from 'cmdk'
@@ -37,10 +37,10 @@ function CommandDialog({
   showCloseButton = true,
   ...props
 }: React.ComponentProps<typeof Dialog> & {
-  title?: string
-  description?: string
-  className?: string
-  showCloseButton?: boolean
+  title: string
+  description: string
+  className: string
+  showCloseButton: boolean
 }) {
   return (
     <Dialog {...props}>

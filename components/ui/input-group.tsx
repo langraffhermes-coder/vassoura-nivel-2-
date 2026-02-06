@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { cva, type VariantProps } from 'class-variance-authority'
 
@@ -71,7 +71,7 @@ function InputGroupAddon({
         if ((e.target as HTMLElement).closest('button')) {
           return
         }
-        e.currentTarget.parentElement?.querySelector('input')?.focus()
+        e.currentTarget.parentElement.querySelector('input').focus()
       }}
       {...props}
     />

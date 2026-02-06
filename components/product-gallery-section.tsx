@@ -30,7 +30,9 @@ export function ProductGallerySection() {
           <h2 className="text-3xl md:text-5xl font-black text-foreground mb-3 text-balance">
             Detalhes da <span className="text-primary">Vassoura Inteligente 2 em 1</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-sm md:text-base">Veja todos os detalhes antes de decidir. O foco e garantir a melhor escolha para sua limpeza.</p>
+          <p className="text-muted-foreground max-w-2xl mx-auto text-sm md:text-base">
+            Veja todos os detalhes antes de decidir. O foco e garantir a melhor escolha para sua limpeza.
+          </p>
         </div>
 
         <div className="grid gap-6 lg:grid-cols-[220px_1fr] items-start">

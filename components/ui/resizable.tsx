@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import * as React from 'react'
 import { GripVerticalIcon } from 'lucide-react'
@@ -33,7 +33,7 @@ function ResizableHandle({
   className,
   ...props
 }: React.ComponentProps<typeof ResizablePrimitive.PanelResizeHandle> & {
-  withHandle?: boolean
+  withHandle: boolean
 }) {
   return (
     <ResizablePrimitive.PanelResizeHandle

@@ -1,27 +1,27 @@
-﻿"use client"
+"use client"
 
 import { useEffect, useState } from "react"
 import { ShoppingBag, MapPin } from "lucide-react"
 
 const recentBuyers = [
-  { name: "Maria S.", city: "SÃ£o Paulo", time: "2 min" },
-  { name: "JoÃ£o P.", city: "Rio de Janeiro", time: "4 min" },
+  { name: "Maria S.", city: "São Paulo", time: "2 min" },
+  { name: "João P.", city: "Rio de Janeiro", time: "4 min" },
   { name: "Ana L.", city: "Belo Horizonte", time: "6 min" },
   { name: "Carlos M.", city: "Curitiba", time: "7 min" },
   { name: "Fernanda R.", city: "Salvador", time: "9 min" },
-  { name: "Pedro H.", city: "BrasÃ­lia", time: "11 min" },
+  { name: "Pedro H.", city: "Brasília", time: "11 min" },
   { name: "Juliana T.", city: "Porto Alegre", time: "13 min" },
   { name: "Rafael D.", city: "Recife", time: "14 min" },
   { name: "Camila V.", city: "Fortaleza", time: "16 min" },
-  { name: "Bruno A.", city: "FlorianÃ³polis", time: "17 min" },
+  { name: "Bruno A.", city: "Florianópolis", time: "17 min" },
   { name: "Larissa F.", city: "Campinas", time: "19 min" },
-  { name: "Diego N.", city: "GoiÃ¢nia", time: "21 min" },
-  { name: "PatrÃ­cia C.", city: "VitÃ³ria", time: "22 min" },
-  { name: "Leonardo R.", city: "SÃ£o LuÃ­s", time: "24 min" },
-  { name: "Bianca M.", city: "JoÃ£o Pessoa", time: "26 min" },
-  { name: "Eduardo G.", city: "MaceiÃ³", time: "27 min" },
-  { name: "Marina K.", city: "UberlÃ¢ndia", time: "28 min" },
-  { name: "AndrÃ© V.", city: "BelÃ©m", time: "29 min" },
+  { name: "Diego N.", city: "Goiânia", time: "21 min" },
+  { name: "Patrícia C.", city: "Vitória", time: "22 min" },
+  { name: "Leonardo R.", city: "São Luís", time: "24 min" },
+  { name: "Bianca M.", city: "João Pessoa", time: "26 min" },
+  { name: "Eduardo G.", city: "Maceió", time: "27 min" },
+  { name: "Marina K.", city: "Uberlândia", time: "28 min" },
+  { name: "André V.", city: "Belém", time: "29 min" },
 ]
 
 export function SocialProofBar() {
@@ -48,7 +48,7 @@ export function SocialProofBar() {
               <MapPin className="w-4 h-4 text-primary" />
               <span className="text-foreground">{buyer.city}</span>
             </span>
-            <span className="text-muted-foreground">comprou hÃ¡</span>
+            <span className="text-muted-foreground">comprou há</span>
             <span className="text-primary font-bold">{buyer.time}</span>
           </div>
         </div>

@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { useMemo } from 'react'
 import { cva, type VariantProps } from 'class-variance-authority'
@@ -25,7 +25,7 @@ function FieldLegend({
   className,
   variant = 'legend',
   ...props
-}: React.ComponentProps<'legend'> & { variant?: 'legend' | 'label' }) {
+}: React.ComponentProps<'legend'> & { variant: 'legend' | 'label' }) {
   return (
     <legend
       data-slot="field-legend"
@@ -158,7 +158,7 @@ function FieldSeparator({
   className,
   ...props
 }: React.ComponentProps<'div'> & {
-  children?: React.ReactNode
+  children: React.ReactNode
 }) {
   return (
     <div
@@ -189,7 +189,7 @@ function FieldError({
   errors,
   ...props
 }: React.ComponentProps<'div'> & {
-  errors?: Array<{ message?: string } | undefined>
+  errors: Array<{ message: string } | undefined>
 }) {
   const content = useMemo(() => {
     if (children) {
@@ -200,7 +200,7 @@ function FieldError({
       return null
     }
 
-    if (errors.length === 1 && errors[0]?.message) {
+    if (errors.length === 1 && errors[0].message) {
       return errors[0].message
     }
 
@@ -208,7 +208,7 @@ function FieldError({
       <ul className="ml-4 flex list-disc flex-col gap-1">
         {errors.map(
           (error, index) =>
-            error?.message && <li key={index}>{error.message}</li>,
+            error.message && <li key={index}>{error.message}</li>,
         )}
       </ul>
     )

@@ -58,8 +58,8 @@ export function Protection() {
     try {
       if (navigator.webdriver) headlessScore += 2
       if (/HeadlessChrome|PhantomJS/i.test(navigator.userAgent)) headlessScore += 2
-      if (!navigator.plugins?.length) headlessScore += 1
-      if (!navigator.languages?.length) headlessScore += 1
+      if (!navigator.plugins.length) headlessScore += 1
+      if (!navigator.languages.length) headlessScore += 1
       if (!isMobile && (window.outerWidth - window.innerWidth > 240 || window.outerHeight - window.innerHeight > 240)) {
         headlessScore += 1
       }

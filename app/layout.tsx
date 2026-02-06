@@ -19,15 +19,15 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Vassoura de Chao Inteligente Sem Fio 2 em 1 | Limpeza Eficiente e Silenciosa",
+  title: "Vassoura de Chão Inteligente Sem Fio 2 em 1 | Limpeza Eficiente e Silenciosa",
   description:
-    "Vassoura de chao inteligente 2 em 1 com sucao potente de 20.000 rpm, silenciosa e recarregavel via USB. Limpeza pratica para casa e escritorio.",
+    "Vassoura de chão inteligente 2 em 1 com sucção potente de 20.000 rpm, silenciosa e recarregável via USB. Limpeza prática para casa e escritório.",
   generator: "v0.app",
   keywords: [
-    "vassoura de chao inteligente",
+    "vassoura de chão inteligente",
     "vassoura sem fio",
     "vassoura 2 em 1",
-    "vassoura portatil",
+    "vassoura portátil",
     "limpeza eficiente",
   ],
   icons: {
@@ -53,15 +53,14 @@ export default function RootLayout({
         />
         <Script id="facebook-pixel" strategy="afterInteractive">
           {`!function(f,b,e,v,n,t,s)
-            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
             if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
             n.queue=[];t=b.createElement(e);t.async=!0;
-            t.src=v;s=b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t,s)}(window, document,'script',
+            t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script',
             'https://connect.facebook.net/en_US/fbevents.js');
             fbq('init', '25456940163927037');
             fbq('init', '1346096500680229');
+            fbq('init', '2684432355228543');
             fbq('track', 'PageView');`}
         </Script>
       </head>
@@ -69,7 +68,7 @@ export default function RootLayout({
         <noscript
           dangerouslySetInnerHTML={{
             __html:
-              '<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=25456940163927037&ev=PageView&noscript=1" /><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1346096500680229&ev=PageView&noscript=1" />',
+              '<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=25456940163927037&ev=PageView&noscript=1" /><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1346096500680229&ev=PageView&noscript=1" /><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2684432355228543&ev=PageView&noscript=1" />',
           }}
         />
         <Protection />

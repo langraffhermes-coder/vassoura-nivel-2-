@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import { Button } from "@/components/ui/button"
 import { Truck, ShieldCheck, Clock, Flame, CreditCard, Sparkles } from "lucide-react"
@@ -54,7 +54,7 @@ export function OfferSection() {
         <div className="text-center mb-12 md:mb-16 animate-fade-in-up">
           <div className="inline-flex items-center gap-1.5 md:gap-2.5 bg-gradient-to-r from-[#E53935] to-[#C62828] text-white px-5 md:px-8 py-3 md:py-4 rounded-full text-sm md:text-lg font-black mb-6 md:mb-8 shadow-premium-lg shadow-[#E53935]/30 animate-pulse-fast">
             <Flame className="w-5 h-5 md:w-6 md:h-6" />
-            <span className="hidden sm:inline">OFERTA ESPECIAL - ULTIMAS HORAS</span>
+            <span className="hidden sm:inline">OFERTA ESPECIAL - ÚLTIMAS HORAS</span>
             <span className="sm:hidden">OFERTA ESPECIAL</span>
             <Sparkles className="w-4 h-4 md:w-5 md:h-5" />
           </div>
@@ -93,7 +93,7 @@ export function OfferSection() {
                 backgroundSize: "1000px 100%",
               }}
             />
-            <p className="text-white font-black text-xl tracking-wide relative z-10">FRETE GRATIS PARA TODO BRASIL</p>
+            <p className="text-white font-black text-xl tracking-wide relative z-10">FRETE GRÁTIS PARA TODO BRASIL</p>
           </div>
 
           <div className="p-5 sm:p-8 md:p-10 lg:p-14">
@@ -112,7 +112,7 @@ export function OfferSection() {
 
               <div className="flex items-center justify-center gap-2 md:gap-2.5 text-sm md:text-lg bg-primary/5 rounded-xl px-4 md:px-6 py-3 md:py-4 border border-primary/10">
                 <CreditCard className="w-5 h-5 md:w-6 md:h-6 text-primary flex-shrink-0" />
-                <span className="text-foreground text-center font-bold">Oferta valida somente para pagamento via PIX</span>
+                <span className="text-foreground text-center font-bold">Oferta válida somente para pagamento via PIX</span>
               </div>
             </div>
 
@@ -132,7 +132,7 @@ export function OfferSection() {
               </Button>
 
               <p className="text-center text-xs md:text-sm text-muted-foreground bg-[#E53935]/5 py-2.5 md:py-3 px-3 md:px-4 rounded-xl border border-[#E53935]/10">
-                Estoque limitado: apenas <strong className="text-[#E53935] text-sm md:text-base">{stockCount} unidades</strong> disponiveis nesta oferta
+                Estoque limitado: apenas <strong className="text-[#E53935] text-sm md:text-base">{stockCount} unidades</strong> disponíveis nesta oferta
               </p>
             </div>
 
@@ -141,7 +141,7 @@ export function OfferSection() {
                 <div className="w-12 h-12 md:w-16 md:h-16 bg-[#27AE60]/10 rounded-xl md:rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Truck className="w-6 h-6 md:w-8 md:h-8 text-[#27AE60]" />
                 </div>
-                <span className="text-xs md:text-sm text-foreground font-bold text-center">Frete Gratis</span>
+                <span className="text-xs md:text-sm text-foreground font-bold text-center">Frete Grátis</span>
                 <span className="text-[10px] md:text-xs text-muted-foreground text-center">Todo Brasil</span>
               </div>
               <div className="flex flex-col items-center gap-2 md:gap-3 group">
@@ -155,8 +155,8 @@ export function OfferSection() {
                 <div className="w-12 h-12 md:w-16 md:h-16 bg-primary/10 rounded-xl md:rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Clock className="w-6 h-6 md:w-8 md:h-8 text-primary" />
                 </div>
-                <span className="text-xs md:text-sm text-foreground font-bold text-center">Entrega Rapida</span>
-                <span className="text-[10px] md:text-xs text-muted-foreground text-center">3-7 dias uteis</span>
+                <span className="text-xs md:text-sm text-foreground font-bold text-center">Entrega Rápida</span>
+                <span className="text-[10px] md:text-xs text-muted-foreground text-center">3-7 dias úteis</span>
               </div>
             </div>
           </div>

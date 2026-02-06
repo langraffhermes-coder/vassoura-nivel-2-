@@ -1,45 +1,45 @@
-﻿import { Check, Zap, Battery, Sparkles, Wind, Feather, Droplets, Thermometer, RotateCw } from "lucide-react"
+import { Check, Zap, Battery, Sparkles, Wind, Feather, Droplets, Thermometer, RotateCw } from "lucide-react"
 import { SpecsModal } from "./specs-modal"
 
 const features = [
   {
     icon: Zap,
-    title: "Sucacao de 20.000 rpm",
-    description: "Motor potente para remover poeira e sujeira com precisao.",
+    title: "Sucção de 20.000 rpm",
+    description: "Motor potente para remover poeira e sujeira com precisão.",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
   {
     icon: Wind,
-    title: "Operacao Ultrasilenciosa",
-    description: "Limpeza discreta que nao interrompe o descanso ou trabalho.",
+    title: "Operação Ultrasilenciosa",
+    description: "Limpeza discreta que não interrompe o descanso ou trabalho.",
     color: "text-[#E53935]",
     bgColor: "bg-[#E53935]/10",
   },
   {
     icon: Sparkles,
     title: "2 em 1: Varre e Aspira",
-    description: "Uma unica ferramenta para varrer e aspirar com eficiencia.",
+    description: "Uma única ferramenta para varrer e aspirar com eficiência.",
     color: "text-[#00BFA6]",
     bgColor: "bg-[#00BFA6]/10",
   },
   {
     icon: Droplets,
-    title: "Descarte por Botao",
-    description: "Reservatorio de po com descarte pratico e seguro.",
+    title: "Descarte por Botão",
+    description: "Reservatório de pó com descarte prático e seguro.",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
   {
     icon: Feather,
-    title: "Leve e Portatil",
-    description: "Aproximadamente 1112 g para uso confortavel no dia a dia.",
+    title: "Leve e Portátil",
+    description: "Aproximadamente 1112 g para uso confortável no dia a dia.",
     color: "text-[#00BFA6]",
     bgColor: "bg-[#00BFA6]/10",
   },
   {
     icon: Battery,
-    title: "USB Recarregavel",
+    title: "USB Recarregável",
     description: "Bateria 18650 de 2000mAh com recarga via USB.",
     color: "text-[#27AE60]",
     bgColor: "bg-[#27AE60]/10",
@@ -47,14 +47,14 @@ const features = [
   {
     icon: RotateCw,
     title: "Design Inteligente",
-    description: "Escovas robustas e pontas pensadas para alcancar cantos.",
+    description: "Escovas robustas e pontas pensadas para alcançar cantos.",
     color: "text-primary",
     bgColor: "bg-primary/10",
   },
   {
     icon: Thermometer,
-    title: "Uso Versatil",
-    description: "Ideal para quartos, salas, escritorios e hoteis.",
+    title: "Uso Versátil",
+    description: "Ideal para quartos, salas, escritórios e hotéis.",
     color: "text-[#00BFA6]",
     bgColor: "bg-[#00BFA6]/10",
   },
@@ -66,13 +66,13 @@ export function SolutionSection() {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
           <span className="inline-block text-[#00BFA6] font-semibold text-sm tracking-wider uppercase mb-4">
-            A SOLUCAO DEFINITIVA
+            A SOLUÇÃO DEFINITIVA
           </span>
           <h2 className="text-3xl md:text-5xl font-black text-foreground mb-6 text-balance">
             Apresentamos a <span className="text-primary">Vassoura Inteligente 2 em 1</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            A solucao pratica para manter casa e escritorio impecaveis com o minimo esforco.
+            A solução prática para manter casa e escritório impecáveis com o mínimo esforço.
           </p>
         </div>
 
@@ -89,8 +89,8 @@ export function SolutionSection() {
                 <Droplets className="w-20 h-20 text-primary" />
               </div>
               <p className="text-foreground text-xl font-bold">Vassoura Inteligente 2 em 1</p>
-              <p className="text-muted-foreground mt-2">Vassoura de Chao Sem Fio 2 em 1</p>
-              <p className="text-sm text-muted-foreground mt-1">USB Recarregavel</p>
+              <p className="text-muted-foreground mt-2">Vassoura de Chão Sem Fio 2 em 1</p>
+              <p className="text-sm text-muted-foreground mt-1">USB Recarregável</p>
             </div>
           </div>
         </div>
@@ -117,7 +117,7 @@ export function SolutionSection() {
 
         {/* Checkmarks - verde */}
         <div className="mt-12 flex flex-wrap justify-center gap-x-8 gap-y-4">
-          {["Sem Fio", "2 em 1", "Ultrasilenciosa", "USB Recarregavel", "Leve (1,1 kg)"].map((item) => (
+          {["Sem Fio", "2 em 1", "Ultrasilenciosa", "USB Recarregável", "Leve (1,1 kg)"].map((item) => (
             <div key={item} className="flex items-center gap-2">
               <Check className="w-5 h-5 text-[#27AE60]" />
               <span className="text-foreground font-medium">{item}</span>

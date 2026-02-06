@@ -6,7 +6,6 @@ import { ProductGallerySection } from "@/components/product-gallery-section"
 import { TestimonialsSection } from "@/components/testimonials-section"
 import { GuaranteeSection } from "@/components/guarantee-section"
 import { OfferSection } from "@/components/offer-section"
-import { ComparisonSection } from "@/components/comparison-section"
 import { FaqSection } from "@/components/faq-section"
 import { StickyCtaBar } from "@/components/sticky-cta-bar"
 import { UrgencyTopBar } from "@/components/urgency-top-bar"
@@ -77,7 +76,6 @@ export default function Home() {
       <SocialProofBar />
       <ProductGallerySection />
       <OfferSection />
-      <ComparisonSection />
       <TestimonialsSection />
       <GuaranteeSection />
       <FaqSection />

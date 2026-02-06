@@ -1,15 +1,15 @@
 ﻿"use client"
 
 import { useEffect, useState } from "react"
-import { ShoppingCart, MapPin, Clock } from "lucide-react"
+import { ShoppingCart } from "lucide-react"
 import { createPortal } from "react-dom"
 
 const mockPurchases = [
-  { name: "Carlos R.", city: "SÃ£o Paulo, SP", timeAgo: "3 min" },
+  { name: "Carlos R.", city: "Sao Paulo, SP", timeAgo: "3 min" },
   { name: "Maria L.", city: "Rio de Janeiro, RJ", timeAgo: "5 min" },
-  { name: "JoÃ£o S.", city: "Belo Horizonte, MG", timeAgo: "7 min" },
+  { name: "Joao S.", city: "Belo Horizonte, MG", timeAgo: "7 min" },
   { name: "Ana P.", city: "Porto Alegre, RS", timeAgo: "8 min" },
-  { name: "Pedro M.", city: "BrasÃ­lia, DF", timeAgo: "2 min" },
+  { name: "Pedro M.", city: "Brasilia, DF", timeAgo: "2 min" },
   { name: "Lucia F.", city: "Salvador, BA", timeAgo: "4 min" },
   { name: "Roberto K.", city: "Curitiba, PR", timeAgo: "6 min" },
   { name: "Fernanda T.", city: "Fortaleza, CE", timeAgo: "9 min" },
@@ -27,14 +27,12 @@ export function LivePurchasePopup() {
   useEffect(() => {
     if (!mounted) return
 
-    // Show first notification after 10 seconds
     const initialDelay = setTimeout(() => {
       showRandomPurchase()
     }, 10000)
 
-    // Then show every 60-90 seconds (reduced frequency)
     const interval = setInterval(() => {
-      if (Math.random() > 0.5) { // 50% chance to show
+      if (Math.random() > 0.5) {
         showRandomPurchase()
       }
     }, 60000 + Math.random() * 30000)
@@ -50,10 +48,9 @@ export function LivePurchasePopup() {
     setCurrentPurchase(randomPurchase)
     setIsVisible(true)
 
-    // Hide after 6 seconds
     setTimeout(() => {
       setIsVisible(false)
-      setTimeout(() => setCurrentPurchase(null), 300) // Wait for animation
+      setTimeout(() => setCurrentPurchase(null), 300)
     }, 6000)
   }
 
@@ -69,12 +66,12 @@ export function LivePurchasePopup() {
         <div className="w-6 h-6 bg-[#27AE60]/10 rounded-full flex items-center justify-center flex-shrink-0">
           <ShoppingCart className="w-3 h-3 text-[#27AE60]" />
         </div>
-        
+
         <div className="flex-1 min-w-0">
           <p className="text-xs font-bold text-foreground leading-tight">
             <span className="text-[#27AE60]">{currentPurchase.name}</span> comprou
           </p>
-          <p className="text-[10px] text-muted-foreground">hÃ¡ {currentPurchase.timeAgo}</p>
+          <p className="text-[10px] text-muted-foreground">ha {currentPurchase.timeAgo}</p>
         </div>
 
         <div className="w-1.5 h-1.5 bg-[#27AE60] rounded-full animate-pulse flex-shrink-0" />
