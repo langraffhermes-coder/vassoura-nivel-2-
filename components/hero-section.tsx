@@ -25,7 +25,7 @@ export function HeroSection() {
         <div className="flex items-center gap-2 md:gap-3">
           <div className="relative w-16 h-16 md:w-20 md:h-20">
             <Image
-              src="/images/logo/Gemini_Generated_Image_asm2ylasm2ylasm2.png"
+              src="/images/logo/logo.png"
               alt="Vassoura Inteligente"
               fill
               className="object-contain"
