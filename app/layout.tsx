@@ -19,15 +19,15 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Vassoura de Chão Inteligente Sem Fio 2 em 1 | Limpeza Eficiente e Silenciosa",
+  title: "Vassoura de Chao Inteligente Sem Fio 2 em 1 | Limpeza Eficiente e Silenciosa",
   description:
-    "Vassoura de chão inteligente 2 em 1 com sucção potente de 20.000 rpm, silenciosa e recarregável via USB. Limpeza prática para casa e escritório.",
+    "Vassoura de chao inteligente 2 em 1 com sucao potente de 20.000 rpm, silenciosa e recarregavel via USB. Limpeza pratica para casa e escritorio.",
   generator: "v0.app",
   keywords: [
-    "vassoura de chão inteligente",
+    "vassoura de chao inteligente",
     "vassoura sem fio",
     "vassoura 2 em 1",
-    "vassoura portátil",
+    "vassoura portatil",
     "limpeza eficiente",
   ],
   icons: {

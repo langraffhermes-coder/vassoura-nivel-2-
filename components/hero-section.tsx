@@ -41,8 +41,8 @@ export function HeroSection() {
         <div className="flex items-center gap-3 md:gap-6 text-xs md:text-sm">
           <div className="flex items-center gap-1.5 md:gap-2 bg-[#27AE60]/10 px-2 md:px-3 py-1 md:py-1.5 rounded-full border border-[#27AE60]/20">
             <Truck className="w-3 h-3 md:w-4 md:h-4 text-[#27AE60]" />
-            <span className="text-white font-semibold hidden sm:inline">Frete Grátis</span>
-            <span className="text-white font-semibold sm:hidden">Grátis</span>
+            <span className="text-white font-semibold hidden sm:inline">Frete Gratis</span>
+            <span className="text-white font-semibold sm:hidden">Gratis</span>
           </div>
           <div className="hidden sm:flex items-center gap-2 bg-[#27AE60]/10 px-3 py-1.5 rounded-full border border-[#27AE60]/20">
             <ShieldCheck className="w-4 h-4 text-[#27AE60]" />
@@ -60,13 +60,13 @@ export function HeroSection() {
           </div>
           <span className="text-[#AAB4C3] text-xs md:text-sm font-medium">4.9/5</span>
           <div className="w-px h-3 md:h-4 bg-white/10" />
-          <span className="text-white text-xs md:text-sm font-semibold">2.847 avaliações</span>
+          <span className="text-white text-xs md:text-sm font-semibold">2.847 avaliacoes</span>
           <Award className="w-3 h-3 md:w-4 md:h-4 text-yellow-400" />
         </div>
 
         <div className="inline-flex items-center gap-2 md:gap-2.5 bg-gradient-to-r from-[#E53935] to-[#C62828] border border-[#E53935]/40 text-white px-4 md:px-6 py-2.5 md:py-3 rounded-full text-xs md:text-sm font-bold mb-6 md:mb-8 shadow-lg shadow-[#E53935]/40">
           <Zap className="w-4 h-4 md:w-5 md:h-5" />
-          <span className="hidden sm:inline">ÚLTIMAS {heroStock} UNIDADES COM 79% OFF</span>
+          <span className="hidden sm:inline">ULTIMAS {heroStock} UNIDADES COM 79% OFF</span>
           <span className="sm:hidden">{heroStock} UNIDADES - 79% OFF</span>
         </div>
 
@@ -75,9 +75,9 @@ export function HeroSection() {
         </h1>
 
         <p className="mt-3 md:mt-4 text-base sm:text-lg md:text-xl lg:text-2xl text-[#AAB4C3] max-w-3xl leading-relaxed text-pretty px-2">
-          Com a <strong className="text-white font-bold">Vassoura de Chão Inteligente Sem Fio 2 em 1</strong>, você
-          <strong className="text-[#00BFA6]"> varre e aspira ao mesmo tempo</strong>, com motor de 20.000 rpm, operação
-          ultrasilenciosa e bateria recarregável via USB.
+          Com a <strong className="text-white font-bold">Vassoura de Chao Inteligente Sem Fio 2 em 1</strong>, voce
+          <strong className="text-[#00BFA6]"> varre e aspira ao mesmo tempo</strong>, com motor de 20.000 rpm, operacao
+          ultrasilenciosa e bateria recarregavel via USB.
         </p>
 
         <div className="mt-3 md:mt-4 flex items-center justify-center gap-2 md:gap-3 text-[#AAB4C3] px-2">
@@ -94,7 +94,7 @@ export function HeroSection() {
             allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture"
             allowFullScreen
             className="h-full w-full"
-            title="Vassoura Inteligente 2 em 1 - Apresentação"
+            title="Vassoura Inteligente 2 em 1 - Apresentacao"
             style={{ border: "none" }}
           />
         </div>
@@ -109,7 +109,7 @@ export function HeroSection() {
           </Button>
           <div className="flex items-center justify-center gap-2 text-[#AAB4C3] text-xs md:text-sm bg-white/5 backdrop-blur-sm rounded-lg px-3 md:px-4 py-2.5 md:py-3 border border-white/10">
             <ShieldCheck className="w-4 h-4 md:w-5 md:h-5 text-[#27AE60] flex-shrink-0" />
-            <span className="text-center">Compra 100% segura - Satisfação garantida ou seu dinheiro de volta</span>
+            <span className="text-center">Compra 100% segura - Satisfacao garantida ou seu dinheiro de volta</span>
           </div>
         </div>
 
