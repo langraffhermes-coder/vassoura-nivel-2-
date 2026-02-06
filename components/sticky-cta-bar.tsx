@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 
 export function StickyCtaBar() {
@@ -8,7 +9,15 @@ export function StickyCtaBar() {
       <div className="mx-auto max-w-6xl px-4 md:px-6 py-3 md:py-4">
         <div className="flex flex-col md:flex-row items-center justify-between gap-3 md:gap-6">
           <div className="flex items-center gap-3">
-            <div className="relative w-12 h-12 md:w-14 md:h-14 rounded-xl bg-[#F1F5F9] border border-border/60" />
+            <div className="relative w-12 h-12 md:w-14 md:h-14 rounded-xl bg-[#F1F5F9] border border-border/60 overflow-hidden">
+              <Image
+                src="/images/produto-fotos-optimized/1.jpg"
+                alt="Vassoura Inteligente 2 em 1"
+                fill
+                className="object-cover"
+                sizes="56px"
+              />
+            </div>
             <div>
               <p className="font-black text-foreground text-lg md:text-xl mb-1">Vassoura Inteligente 2 em 1</p>
               <div className="flex items-center gap-2">
