@@ -3,7 +3,6 @@
 import { Button } from "@/components/ui/button"
 import { Truck, ShieldCheck, Clock, Flame, CreditCard, Sparkles } from "lucide-react"
 import { useEffect, useState } from "react"
-import { CheckoutModal } from "./checkout-modal"
 import { SavingsCalculator } from "./savings-calculator"
 import { sharedState } from "./urgency-top-bar"
 
@@ -18,8 +17,8 @@ const formatTimeLeft = (target: number) => {
 
 export function OfferSection() {
   const [timeLeft, setTimeLeft] = useState({ hours: 0, minutes: 0, seconds: 0 })
-  const [showCheckout, setShowCheckout] = useState(false)
   const [stockCount, setStockCount] = useState(sharedState.stockCount)
+  const checkoutUrl = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
 
   useEffect(() => {
     sharedState.init()
@@ -125,7 +124,7 @@ export function OfferSection() {
               <Button
                 size="lg"
                 className="w-full text-sm sm:text-lg md:text-xl py-5 sm:py-6 md:py-8 px-4 sm:px-6 bg-gradient-to-r from-[#E53935] to-[#C62828] hover:from-[#C62828] hover:to-[#B71C1C] text-white font-black shadow-premium-lg shadow-[#E53935]/40 transition-all duration-300 hover:scale-[1.02] rounded-xl md:rounded-2xl text-center leading-tight whitespace-normal flex items-center justify-center gap-2 sm:gap-3"
-                onClick={() => setShowCheckout(true)}
+                onClick={() => (window.location.href = checkoutUrl)}
               >
                 <Sparkles className="hidden sm:block w-5 h-5 md:w-6 md:h-6" />
                 <span className="flex-1 text-center">QUERO MINHA VASSOURA INTELIGENTE 2 EM 1</span>
@@ -163,15 +162,6 @@ export function OfferSection() {
           </div>
         </div>
       </div>
-
-      <CheckoutModal
-        open={showCheckout}
-        onClose={() => setShowCheckout(false)}
-        onConfirm={() => {
-          const url = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
-          window.location.href = url
-        }}
-      />
     </section>
   )
 }

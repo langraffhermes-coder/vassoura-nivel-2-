@@ -4,13 +4,12 @@ import { Button } from "@/components/ui/button"
 import { ShoppingCart, X, Flame, Droplets, Sparkles } from "lucide-react"
 import { useEffect, useState } from "react"
 import { sharedState } from "./urgency-top-bar"
-import { CheckoutModal } from "./checkout-modal"
 
 export function StickyCtaBar() {
   const [isVisible, setIsVisible] = useState(false)
   const [isDismissed, setIsDismissed] = useState(false)
   const [stockCount, setStockCount] = useState(sharedState.stockCount)
-  const [showCheckout, setShowCheckout] = useState(false)
+  const checkoutUrl = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
 
   useEffect(() => {
     const handleScroll = () => {
@@ -89,7 +88,7 @@ export function StickyCtaBar() {
           <Button
             size="lg"
             className="relative w-full sm:w-auto bg-gradient-to-r from-[#E53935] via-[#FF4444] to-[#C62828] hover:from-[#C62828] hover:to-[#B71C1C] text-white font-black px-3 sm:px-6 md:px-8 py-4 sm:py-5 md:py-6 shadow-2xl shadow-[#E53935]/50 transition-all duration-300 rounded-xl md:rounded-2xl text-xs sm:text-sm md:text-base leading-tight flex items-center justify-center gap-1 sm:gap-2 md:gap-3 border-2 border-white/20 overflow-hidden"
-            onClick={() => setShowCheckout(true)}
+            onClick={() => (window.location.href = checkoutUrl)}
           >
             {/* Efeito de shimmer */}
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
@@ -111,14 +110,6 @@ export function StickyCtaBar() {
         </div>
       </div>
 
-      <CheckoutModal
-        open={showCheckout}
-        onClose={() => setShowCheckout(false)}
-        onConfirm={() => {
-          const url = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
-          window.location.href = url
-        }}
-      />
     </div>
   )
 }

@@ -4,12 +4,11 @@ import Image from "next/image"
 import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
 import { ShieldCheck, Truck, Star, Zap, Award } from "lucide-react"
-import { CheckoutModal } from "./checkout-modal"
 import { sharedState } from "./urgency-top-bar"
 
 export function HeroSection() {
-  const [showCheckout, setShowCheckout] = useState(false)
   const [heroStock, setHeroStock] = useState(sharedState.stockCount)
+  const checkoutUrl = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
 
   useEffect(() => {
     sharedState.init()
@@ -104,7 +103,7 @@ export function HeroSection() {
           <Button
             size="lg"
             className="w-full text-sm sm:text-lg md:text-xl px-6 sm:px-8 md:px-10 py-5 sm:py-6 md:py-8 bg-gradient-to-r from-[#E53935] to-[#C62828] hover:from-[#C62828] hover:to-[#B71C1C] text-white font-black shadow-premium-lg shadow-[#E53935]/40 transition-all duration-300 hover:scale-[1.02] hover:-translate-y-0.5 rounded-xl whitespace-nowrap leading-tight inline-flex items-center justify-center gap-2 animate-pulse hover:animate-none group"
-            onClick={() => setShowCheckout(true)}
+            onClick={() => (window.location.href = checkoutUrl)}
           >
             <span className="text-center group-hover:scale-105 transition-transform">QUERO MINHA VASSOURA INTELIGENTE 2 EM 1</span>
           </Button>
@@ -121,14 +120,6 @@ export function HeroSection() {
         </div>
       </div>
 
-      <CheckoutModal
-        open={showCheckout}
-        onClose={() => setShowCheckout(false)}
-        onConfirm={() => {
-          const url = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
-          window.location.href = url
-        }}
-      />
     </section>
   )
 }

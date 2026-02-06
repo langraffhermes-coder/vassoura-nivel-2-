@@ -1,13 +1,11 @@
 ﻿"use client"
 
-import { useState } from "react"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, ShieldCheck, Truck, Star } from "lucide-react"
-import { CheckoutModal } from "./checkout-modal"
 
 export function FinalCtaSection() {
-  const [showCheckout, setShowCheckout] = useState(false)
+  const checkoutUrl = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
 
   return (
     <section className="py-16 sm:py-20 px-4 sm:px-6 bg-gradient-to-b from-white to-[#F5F7FA]">
@@ -64,7 +62,7 @@ export function FinalCtaSection() {
           <Button
             size="lg"
             className="w-full text-sm sm:text-lg md:text-xl py-6 sm:py-7 md:py-8 px-5 sm:px-8 min-h-[64px] sm:min-h-[72px] bg-[#E53935] hover:bg-[#C62828] text-white font-black shadow-lg shadow-[#E53935]/30 transition-all duration-300 hover:scale-[1.02] text-center leading-tight whitespace-normal flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-3 rounded-xl"
-            onClick={() => setShowCheckout(true)}
+            onClick={() => (window.location.href = checkoutUrl)}
           >
             <span className="text-center">QUERO MINHA VASSOURA INTELIGENTE 2 EM 1</span>
             <ArrowRight className="w-6 h-6 sm:ml-1 flex-shrink-0" />
@@ -110,14 +108,6 @@ export function FinalCtaSection() {
           </div>
         </div>
 
-        <CheckoutModal
-          open={showCheckout}
-          onClose={() => setShowCheckout(false)}
-          onConfirm={() => {
-            const url = "https://seguro.dreamebrasil.com/api/public/shopify?product=1649182565758&store=16491"
-            window.location.href = url
-          }}
-        />
       </div>
     </section>
   )
